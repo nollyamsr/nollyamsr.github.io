@@ -5,33 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bestiário · Wiki de Velárdia Saga</title>
 <meta name="description" content="O registro de cada monstro e chefe: marcos de abates, bônus permanentes e o que você descobre.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Bestiário · Wiki de Velárdia Saga">
+<meta property="og:description" content="O registro de cada monstro e chefe: marcos de abates, bônus permanentes e o que você descobre.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#ef6351">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351" open><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -39,41 +45,50 @@
 <a href="../aventura/chefes.html">Guardiões e chefes</a>
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
-<a href="../aventura/bestiario.html" class="atual">Bestiário</a>
-<h4>Equipamentos</h4>
+<a href="../aventura/bestiario.html" class="atual" aria-current="page">Bestiário</a>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Aventura</p><div class="tag">Aventura</div><h1>Bestiário</h1><p class="lead">O registro de cada monstro e chefe: marcos de abates, bônus permanentes e o que você descobre.</p><section id="marcos"><h2>Como funciona</h2><p>Abre na fase <b>3</b>. Cada monstro, guardião e chefe da Aventura tem <b>5 níveis</b> de abates. Cada nível alcançado dá, <b>para sempre</b>, <b>+0,1% de Ataque, +0,2% de Ouro e +0,2% de XP</b>. Ao chegar no <b>nível 5</b> de um monstro, você ganha também <b>10 Éter</b> (uma vez). Só contam os abates da <b>Aventura com o jogo aberto</b> (Torre, Chefe da Semana e Masmorras não somam).</p><div class="scroll"><table class=""><thead><tr><th></th><th>Nível 1</th><th>Nível 2</th><th>Nível 3</th><th>Nível 4</th><th>Nível 5</th></tr></thead><tbody><tr><td><b>Monstros comuns</b> (abates)</td><td>50</td><td>250</td><td>1.000</td><td>3.000</td><td>10.000</td></tr><tr><td><b>Chefes e guardiões</b> (vitórias)</td><td>1</td><td>5</td><td>15</td><td>30</td><td>50</td></tr></tbody></table></div></section>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/luta_novos_luta_bestiario.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Aventura</p><h1>Bestiário</h1><p class="lead">O registro de cada monstro e chefe: marcos de abates, bônus permanentes e o que você descobre.</p></div></div><section id="marcos"><h2>Como funciona</h2><p>Abre na fase <b>3</b>. Cada monstro, guardião e chefe da Aventura tem <b>5 níveis</b> de abates. Cada nível alcançado dá, <b>para sempre</b>, <b>+0,1% de Ataque, +0,2% de Ouro e +0,2% de XP</b>. Ao chegar no <b>nível 5</b> de um monstro, você ganha também <b>10 Éter</b> (uma vez). Só contam os abates da <b>Aventura com o jogo aberto</b> (Torre, Chefe da Semana e Masmorras não somam).</p><div class="scroll"><table class=""><thead><tr><th></th><th>Nível 1</th><th>Nível 2</th><th>Nível 3</th><th>Nível 4</th><th>Nível 5</th></tr></thead><tbody><tr><td><b>Monstros comuns</b> (abates)</td><td>50</td><td>250</td><td>1.000</td><td>3.000</td><td>10.000</td></tr><tr><td><b>Chefes e guardiões</b> (vitórias)</td><td>1</td><td>5</td><td>15</td><td>30</td><td>50</td></tr></tbody></table></div></section>
 <section id="ensina"><h2>O que o Bestiário ensina</h2><ul><li><b>Nível 1:</b> onde o monstro aparece (com o atalho <i>Ver no mapa</i>).</li><li><b>Nível 2 dos chefes:</b> o golpe do chefe e o que ele faz.</li><li><b>Nível 3 dos chefes:</b> a fraqueza elemental.</li></ul></section>
-<section id="ovos"><h2>Ovos de pet</h2><p>No modelo novo de pets, os abates da Aventura também enchem a <b>barra de ovo da região</b>. Veja <a href="../pets/ovos.html">Ovos e Bestiário</a>.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<section id="ovos"><h2>Ovos de pet</h2><p>Os abates da Aventura também enchem a <b>barra de ovo da região</b>. Veja <a href="../pets/ovos.html">Ovos e Bestiário</a>.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../aventura/elementos.html"><small>← Anterior</small><b>Elementos e Quebra de guarda</b></a><a class="prox" href="../equipamentos/equipamentos.html"><small>Próxima →</small><b>Equipamentos: peças, graus e status</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#marcos">Como funciona</a><a href="#ensina">O que o Bestiário ensina</a><a href="#ovos">Ovos de pet</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

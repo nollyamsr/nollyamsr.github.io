@@ -5,79 +5,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>As 4 regiões do Ato 1 · Wiki de Velárdia Saga</title>
 <meta name="description" content="Vila em Cinzas, Ruínas do Velho Reino, Mata Antiga e Pico dos Dragões: fases, monstros e chefes.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="As 4 regiões do Ato 1 · Wiki de Velárdia Saga">
+<meta property="og:description" content="Vila em Cinzas, Ruínas do Velho Reino, Mata Antiga e Pico dos Dragões: fases, monstros e chefes.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#ef6351">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351" open><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
-<a href="../aventura/regioes.html" class="atual">As 4 regiões do Ato 1</a>
+<a href="../aventura/regioes.html" class="atual" aria-current="page">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
 <a href="../aventura/monstros.html">Monstros</a>
 <a href="../aventura/chefes.html">Guardiões e chefes</a>
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Aventura</p><div class="tag">Aventura</div><h1>As 4 regiões do Ato 1</h1><p class="lead">Vila em Cinzas, Ruínas do Velho Reino, Mata Antiga e Pico dos Dragões: fases, monstros e chefes.</p><p>O Ato 1 conta a queda de Velárdia e a busca por <b>Vórax, o Dragão de Cinzas</b>. Cada região tem seus monstros, um guardião no meio e um chefe no fim. A região onde o herói está começa com uma frase de entrada e, ao ser restaurada, ganha outra.</p>
-<nav class="ind"><a href="#floresta_sombria">Vila em Cinzas</a><a href="#cripta">Ruínas do Velho Reino</a><a href="#pantano">Mata Antiga</a><a href="#ceu_dos_dragoes">Pico dos Dragões</a><a href="#notas">Notas</a></nav>
-<section id="floresta_sombria"><h2><small>Fases 1 a 25</small>Vila em Cinzas</h2><div class="stats"><span>Fases <b>1 a 25</b></span><span>Guardião: <b>Sinvor, o Lobo Oco</b> (fase 13)</span><span>Chefe: <b>Brugg, Rei dos Saqueadores</b> (fase 25)</span><span>Relíquia: <b>Coroa de Brugg</b></span></div><p><i>“A fonte ainda corre. É a única coisa viva em Fontevelha.”</i></p><p><i>Ao restaurar: “A fonte voltou a cantar. Alguém, ao longe, voltou para casa.”</i></p><p>Monstros comuns: <a href="monstros.html#slime">Slime</a>, <a href="monstros.html#lobo">Lobo</a>, <a href="monstros.html#goblin">Goblin</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>1</td><td>20</td><td>Slime <small>(chefe)</small></td><td>396</td><td>12</td><td>20</td><td>16</td></tr><tr><td>5</td><td>40</td><td>Lobo <small>(chefe)</small></td><td>849</td><td>14</td><td>25</td><td>21</td></tr><tr><td>10</td><td>40</td><td>Slime <small>(chefe)</small></td><td>2.202</td><td>34</td><td>34</td><td>29</td></tr><tr><td>13</td><td>40</td><td>Sinvor, o Lobo Oco <small>(guardião)</small></td><td>7.977</td><td>87</td><td>101</td><td>68</td></tr><tr><td>18</td><td>40</td><td>Goblin <small>(chefe)</small></td><td>10.117</td><td>73</td><td>81</td><td>76</td></tr><tr><td>25</td><td>40</td><td>Brugg, Rei dos Saqueadores <small>(chefe de região)</small></td><td>26.240</td><td>242</td><td>486</td><td>380</td></tr></tbody></table></div></section>
-<section id="cripta"><h2><small>Fases 26 a 50</small>Ruínas do Velho Reino</h2><div class="stats"><span>Fases <b>26 a 50</b></span><span>Guardião: <b>Vorser, o Cavaleiro Sem Luz</b> (fase 38)</span><span>Chefe: <b>Serak, o Rei que Não Dormiu</b> (fase 50)</span><span>Relíquia: <b>Cetro de Serak</b></span></div><p><i>“Karser ergueu muralhas brancas ao Sol. Caíram, e os que as guardavam não se deitaram.”</i></p><p><i>Ao restaurar: “Os mortos de Karser se deitaram. As muralhas lembraram do Sol.”</i></p><p>Monstros comuns: <a href="monstros.html#esqueleto">Esqueleto</a>, <a href="monstros.html#zumbi">Zumbi</a>, <a href="monstros.html#cultista">Cultista</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>26</td><td>40</td><td>Zumbi <small>(chefe)</small></td><td>28.626</td><td>198</td><td>129</td><td>130</td></tr><tr><td>30</td><td>40</td><td>Cultista <small>(chefe)</small></td><td>41.911</td><td>215</td><td>163</td><td>171</td></tr><tr><td>35</td><td>40</td><td>Zumbi <small>(chefe)</small></td><td>67.498</td><td>379</td><td>218</td><td>239</td></tr><tr><td>38</td><td>40</td><td>Vorser, o Cavaleiro Sem Luz <small>(guardião)</small></td><td>59.894</td><td>709</td><td>432</td><td>367</td></tr><tr><td>43</td><td>40</td><td>Esqueleto <small>(chefe)</small></td><td>129.472</td><td>428</td><td>231</td><td>274</td></tr><tr><td>50</td><td>40</td><td>Serak, o Rei que Não Dormiu <small>(chefe de região)</small></td><td>294.452</td><td>1.392</td><td>2.085</td><td>2.065</td></tr></tbody></table></div></section>
-<section id="pantano"><h2><small>Fases 51 a 75</small>Mata Antiga</h2><div class="stats"><span>Fases <b>51 a 75</b></span><span>Guardião: <b>Thaloth, a Tecelã Velha</b> (fase 63)</span><span>Chefe: <b>Vorthal, o Tronco Oco</b> (fase 75)</span><span>Relíquia: <b>Cerne de Vorthal</b></span></div><p><i>“Os elfos chamavam esta mata de Thalvel, a mata da vida. Agora só as aranhas lhe dão nome.”</i></p><p><i>Ao restaurar: “A mata respirou. Pela primeira vez em muito tempo, um pássaro cantou.”</i></p><p>Monstros comuns: <a href="monstros.html#kobold">Kobold</a>, <a href="monstros.html#homem_lagarto">Homem-Lagarto</a>, <a href="monstros.html#orc">Orc</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>51</td><td>40</td><td>Orc <small>(chefe)</small></td><td>233.874</td><td>856</td><td>553</td><td>707</td></tr><tr><td>55</td><td>40</td><td>Kobold <small>(chefe)</small></td><td>295.260</td><td>749</td><td>465</td><td>618</td></tr><tr><td>60</td><td>40</td><td>Orc <small>(chefe)</small></td><td>395.125</td><td>1.272</td><td>934</td><td>1.300</td></tr><tr><td>63</td><td>40</td><td>Thaloth, a Tecelã Velha <small>(guardião)</small></td><td>484.441</td><td>2.779</td><td>2.780</td><td>2.985</td></tr><tr><td>68</td><td>40</td><td>Homem-Lagarto <small>(chefe)</small></td><td>629.770</td><td>1.393</td><td>1.488</td><td>2.233</td></tr><tr><td>75</td><td>40</td><td>Vorthal, o Tronco Oco <small>(chefe de região)</small></td><td>758.248</td><td>3.893</td><td>8.950</td><td>11.206</td></tr></tbody></table></div></section>
-<section id="ceu_dos_dragoes"><h2><small>Fases 76 a 100</small>Pico dos Dragões</h2><div class="stats"><span>Fases <b>76 a 100</b></span><span>Guardião: <b>Aisoth, a Anciã do Pico</b> (fase 88)</span><span>Chefe: <b>Vórax, o Dragão de Cinzas</b> (fase 100)</span><span>Relíquia: <b>Chifre de Vórax</b></span></div><p><i>“Aqui viviam os dragões, quando dragão ainda era coisa do céu, e não da sombra.”</i></p><p><i>Ao restaurar: “O céu lembrou da manhã. No ninho mais alto, um ovo ainda estava inteiro.”</i></p><p>Monstros comuns: <a href="monstros.html#dragonete">Serpe</a>, <a href="monstros.html#wyvern">Wyvern</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>76</td><td>40</td><td>Wyvern <small>(chefe)</small></td><td>1.062.801</td><td>2.630</td><td>2.372</td><td>3.837</td></tr><tr><td>80</td><td>40</td><td>Wyvern <small>(chefe)</small></td><td>1.341.761</td><td>3.076</td><td>2.994</td><td>5.030</td></tr><tr><td>85</td><td>40</td><td>Serpe <small>(chefe)</small></td><td>1.795.579</td><td>2.940</td><td>4.007</td><td>7.054</td></tr><tr><td>88</td><td>40</td><td>Aisoth, a Anciã do Pico <small>(guardião)</small></td><td>2.079.160</td><td>7.408</td><td>11.931</td><td>16.203</td></tr><tr><td>93</td><td>40</td><td>Serpe <small>(chefe)</small></td><td>2.861.881</td><td>4.024</td><td>6.386</td><td>12.120</td></tr><tr><td>100</td><td>40</td><td>Vórax, o Dragão de Cinzas <small>(chefe de região)</small></td><td>5.916.915</td><td>12.454</td><td>51.215</td><td>81.095</td></tr></tbody></table></div></section>
-<section id="notas"><h2>Notas</h2><div class="tip mudar"><b>Pode mudar:</b> Os números de vida e ataque são os da dificuldade Normal. Os números desta página são os do jogo hoje e podem mudar durante o teste.</div><p>A <a href="fases.html">tabela completa das 100 fases</a> mostra o chefe de cada fase.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/luta_novos_luta_mapa.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Aventura</p><h1>As 4 regiões do Ato 1</h1><p class="lead">Vila em Cinzas, Ruínas do Velho Reino, Mata Antiga e Pico dos Dragões: fases, monstros e chefes.</p></div></div><p>O Ato 1 conta a queda de Velárdia e a busca por <b>Vórax, o Dragão de Cinzas</b>. Cada região tem seus monstros, um guardião no meio e um chefe no fim. A região onde o herói está começa com uma frase de entrada e, ao ser restaurada, ganha outra.</p>
+<nav class="ind" aria-label="Nesta página"><a href="#floresta_sombria">Vila em Cinzas</a><a href="#cripta">Ruínas do Velho Reino</a><a href="#pantano">Mata Antiga</a><a href="#ceu_dos_dragoes">Pico dos Dragões</a><a href="#notas">Notas</a></nav>
+<section id="floresta_sombria"><h2><small>Fases 1 a 25</small>Vila em Cinzas</h2><div class="stats"><span>Fases <b>1 a 25</b></span><span>Guardião: <b>Sinvor, o Lobo Oco</b> (fase 13)</span><span>Chefe: <b>Brugg, Rei dos Saqueadores</b> (fase 25)</span><span>Relíquia: <b>Coroa de Brugg</b></span></div><p><i>“A fonte ainda corre. É a única coisa viva em Fontevelha.”</i></p><p><i>Ao restaurar: “A fonte voltou a cantar. Alguém, ao longe, voltou para casa.”</i></p><p>Monstros comuns: <a href="monstros.html#slime">Slime</a>, <a href="monstros.html#lobo">Lobo</a>, <a href="monstros.html#goblin">Goblin</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>1</td><td>20</td><td>Slime <small>(chefe)</small></td><td>396</td><td>12</td><td>20</td><td>24</td></tr><tr><td>5</td><td>40</td><td>Lobo <small>(chefe)</small></td><td>802</td><td>14</td><td>25</td><td>26</td></tr><tr><td>10</td><td>40</td><td>Slime <small>(chefe)</small></td><td>1.938</td><td>34</td><td>34</td><td>30</td></tr><tr><td>13</td><td>40</td><td>Sinvor, o Lobo Oco <small>(guardião)</small></td><td>6.732</td><td>87</td><td>101</td><td>61</td></tr><tr><td>18</td><td>40</td><td>Goblin <small>(chefe)</small></td><td>7.954</td><td>73</td><td>81</td><td>35</td></tr><tr><td>25</td><td>40</td><td>Brugg, Rei dos Saqueadores <small>(chefe de região)</small></td><td>19.336</td><td>242</td><td>486</td><td>139</td></tr></tbody></table></div></section>
+<section id="cripta"><h2><small>Fases 26 a 50</small>Ruínas do Velho Reino</h2><div class="stats"><span>Fases <b>26 a 50</b></span><span>Guardião: <b>Vorser, o Cavaleiro Sem Luz</b> (fase 38)</span><span>Chefe: <b>Serak, o Rei que Não Dormiu</b> (fase 50)</span><span>Relíquia: <b>Cetro de Serak</b></span></div><p><i>“Karser ergueu muralhas brancas ao Sol. Caíram, e os que as guardavam não se deitaram.”</i></p><p><i>Ao restaurar: “Os mortos de Karser se deitaram. As muralhas lembraram do Sol.”</i></p><p>Monstros comuns: <a href="monstros.html#esqueleto">Esqueleto</a>, <a href="monstros.html#zumbi">Zumbi</a>, <a href="monstros.html#cultista">Cultista</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>26</td><td>40</td><td>Zumbi <small>(chefe)</small></td><td>20.941</td><td>198</td><td>129</td><td>44</td></tr><tr><td>30</td><td>40</td><td>Cultista <small>(chefe)</small></td><td>29.777</td><td>215</td><td>163</td><td>48</td></tr><tr><td>35</td><td>40</td><td>Zumbi <small>(chefe)</small></td><td>46.237</td><td>379</td><td>218</td><td>56</td></tr><tr><td>38</td><td>40</td><td>Vorser, o Cavaleiro Sem Luz <small>(guardião)</small></td><td>40.139</td><td>709</td><td>432</td><td>113</td></tr><tr><td>43</td><td>40</td><td>Esqueleto <small>(chefe)</small></td><td>82.404</td><td>428</td><td>231</td><td>65</td></tr><tr><td>50</td><td>40</td><td>Serak, o Rei que Não Dormiu <small>(chefe de região)</small></td><td>171.896</td><td>1.392</td><td>2.085</td><td>238</td></tr></tbody></table></div></section>
+<section id="pantano"><h2><small>Fases 51 a 75</small>Mata Antiga</h2><div class="stats"><span>Fases <b>51 a 75</b></span><span>Guardião: <b>Thaloth, a Tecelã Velha</b> (fase 63)</span><span>Chefe: <b>Vorthal, o Tronco Oco</b> (fase 75)</span><span>Relíquia: <b>Cerne de Vorthal</b></span></div><p><i>“Os elfos chamavam esta mata de Thalvel, a mata da vida. Agora só as aranhas lhe dão nome.”</i></p><p><i>Ao restaurar: “A mata respirou. Pela primeira vez em muito tempo, um pássaro cantou.”</i></p><p>Monstros comuns: <a href="monstros.html#kobold">Kobold</a>, <a href="monstros.html#homem_lagarto">Homem-Lagarto</a>, <a href="monstros.html#orc">Orc</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>51</td><td>40</td><td>Orc <small>(chefe)</small></td><td>134.858</td><td>856</td><td>553</td><td>82</td></tr><tr><td>55</td><td>40</td><td>Kobold <small>(chefe)</small></td><td>162.055</td><td>749</td><td>465</td><td>89</td></tr><tr><td>60</td><td>40</td><td>Orc <small>(chefe)</small></td><td>203.890</td><td>1.272</td><td>934</td><td>96</td></tr><tr><td>63</td><td>40</td><td>Thaloth, a Tecelã Velha <small>(guardião)</small></td><td>246.458</td><td>2.779</td><td>2.780</td><td>194</td></tr><tr><td>68</td><td>40</td><td>Homem-Lagarto <small>(chefe)</small></td><td>312.907</td><td>1.393</td><td>1.488</td><td>121</td></tr><tr><td>75</td><td>40</td><td>Vorthal, o Tronco Oco <small>(chefe de região)</small></td><td>364.479</td><td>3.893</td><td>8.950</td><td>440</td></tr></tbody></table></div></section>
+<section id="ceu_dos_dragoes"><h2><small>Fases 76 a 100</small>Pico dos Dragões</h2><div class="stats"><span>Fases <b>76 a 100</b></span><span>Guardião: <b>Aisoth, a Anciã do Pico</b> (fase 88)</span><span>Chefe: <b>Vórax, o Dragão de Cinzas</b> (fase 100)</span><span>Relíquia: <b>Chifre de Vórax</b></span></div><p><i>“Aqui viviam os dragões, quando dragão ainda era coisa do céu, e não da sombra.”</i></p><p><i>Ao restaurar: “O céu lembrou da manhã. No ninho mais alto, um ovo ainda estava inteiro.”</i></p><p>Monstros comuns: <a href="monstros.html#dragonete">Serpe</a>, <a href="monstros.html#wyvern">Wyvern</a>.</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Abates</th><th>Chefe de fase (Normal)</th><th>Vida</th><th>Ataque</th><th>Ouro</th><th>XP</th></tr></thead><tbody><tr><td>76</td><td>40</td><td>Wyvern <small>(chefe)</small></td><td>508.463</td><td>2.630</td><td>2.372</td><td>141</td></tr><tr><td>80</td><td>40</td><td>Wyvern <small>(chefe)</small></td><td>629.896</td><td>3.076</td><td>2.994</td><td>164</td></tr><tr><td>85</td><td>40</td><td>Serpe <small>(chefe)</small></td><td>842.944</td><td>2.940</td><td>4.007</td><td>178</td></tr><tr><td>88</td><td>40</td><td>Aisoth, a Anciã do Pico <small>(guardião)</small></td><td>976.071</td><td>7.408</td><td>11.931</td><td>359</td></tr><tr><td>93</td><td>40</td><td>Serpe <small>(chefe)</small></td><td>1.343.524</td><td>4.024</td><td>6.386</td><td>224</td></tr><tr><td>100</td><td>40</td><td>Vórax, o Dragão de Cinzas <small>(chefe de região)</small></td><td>2.777.723</td><td>12.454</td><td>51.215</td><td>815</td></tr></tbody></table></div></section>
+<section id="notas"><h2>Notas</h2><div class="tip mudar"><b>Pode mudar:</b> Os números de vida e ataque são os da dificuldade Normal. Os números desta página são os do jogo hoje e podem mudar durante o teste.</div><p>A <a href="fases.html">tabela completa das 100 fases</a> mostra o chefe de cada fase.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../aventura/aventura.html"><small>← Anterior</small><b>Como funciona a Aventura</b></a><a class="prox" href="../aventura/fases.html"><small>Próxima →</small><b>Tabela das 100 fases</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#floresta_sombria">Vila em Cinzas</a><a href="#cripta">Ruínas do Velho Reino</a><a href="#pantano">Mata Antiga</a><a href="#ceu_dos_dragoes">Pico dos Dragões</a><a href="#notas">Notas</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

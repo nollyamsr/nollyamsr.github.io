@@ -5,76 +5,93 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dificuldades · Wiki de Velárdia Saga</title>
 <meta name="description" content="Normal, Difícil, Pesadelo e Inferno: as mesmas 100 fases com monstros mais fortes e prêmios melhores.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Dificuldades · Wiki de Velárdia Saga">
+<meta property="og:description" content="Normal, Difícil, Pesadelo e Inferno: as mesmas 100 fases com monstros mais fortes e prêmios melhores.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#ef6351">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351" open><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
 <a href="../aventura/monstros.html">Monstros</a>
 <a href="../aventura/chefes.html">Guardiões e chefes</a>
-<a href="../aventura/dificuldades.html" class="atual">Dificuldades</a>
+<a href="../aventura/dificuldades.html" class="atual" aria-current="page">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Aventura</p><div class="tag">Aventura</div><h1>Dificuldades</h1><p class="lead">Normal, Difícil, Pesadelo e Inferno: as mesmas 100 fases com monstros mais fortes e prêmios melhores.</p><div class="tip mudar"><b>Pode mudar:</b> Os números de <b>Pesadelo e Inferno</b> ainda são provisórios e estão sendo calibrados. Difícil também pode mudar. Os números desta página são os do jogo hoje e podem mudar durante o teste.</div>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/missoes_elites.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Aventura</p><h1>Dificuldades</h1><p class="lead">Normal, Difícil, Pesadelo e Inferno: as mesmas 100 fases com monstros mais fortes e prêmios melhores.</p></div></div><div class="tip mudar"><b>Pode mudar:</b> Os números de <b>Pesadelo e Inferno</b> ainda são provisórios e estão sendo calibrados. Difícil também pode mudar. Os números desta página são os do jogo hoje e podem mudar durante o teste.</div>
+<nav class="ind" aria-label="Nesta página"><a href="#como-abrir">Como abrir</a><a href="#forca">Força dos monstros comuns</a><a href="#nivel">Nível dos monstros</a><a href="#premios">O que muda nos prêmios</a></nav>
 <section id="como-abrir"><h2>Como abrir</h2><p>São quatro dificuldades: <b>Normal → Difícil → Pesadelo → Inferno</b>. Cada uma abre ao <b>vencer o Vórax na anterior</b>. Quando abre, aparece um cartão avisando, com o botão para ir direto. As mesmas 100 fases se repetem, com <b>monstros mais fortes e prêmios melhores</b>.</p><ul><li>Cada dificuldade tem o <b>próprio recorde</b> e guarda a fase em que o herói estava.</li><li>A troca fica no alto do Mapa. As fechadas aparecem apagadas e, ao tocar, dizem como abrir.</li><li>AUTO, chefe automático, Poder recomendado e ganho offline seguem a dificuldade ativa.</li><li>A Torre de Aiskar, as Masmorras e o Chefe da Semana <b>não mudam</b>: valem sempre como a Normal.</li></ul></section>
-<section id="forca"><h2>Força dos monstros comuns</h2><p>Vida e ataque de um monstro comum (o mesmo monstro em cada dificuldade):</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Normal</th><th>Difícil</th><th>Pesadelo</th><th>Inferno</th></tr></thead><tbody><tr><td><b>Fase 1</b> (Goblin)</td><td>40 vida · 6 ataque</td><td>60.984 vida · 3.397 ataque</td><td>5.853.712 vida · 28.268 ataque</td><td>561.883.964 vida · 235.309 ataque</td></tr><tr><td><b>Fase 25</b> (Goblin)</td><td>2.386 vida · 110 ataque</td><td>756.612 vida · 10.506 ataque</td><td>72.625.384 vida · 87.483 ataque</td><td>6.971.139.293 vida · 728.166 ataque</td></tr><tr><td><b>Fase 50</b> (Esqueleto)</td><td>12.979 vida · 859 ataque</td><td>1.614.223 vida · 19.675 ataque</td><td>154.945.450 vida · 163.820 ataque</td><td>14.872.848.108 vida · 1.363.585 ataque</td></tr><tr><td><b>Fase 75</b> (Orc)</td><td>97.479 vida · 4.782 ataque</td><td>10.272.623 vida · 52.974 ataque</td><td>986.045.057 vida · 441.061 ataque</td><td>94.648.138.428 vida · 3.671.244 ataque</td></tr><tr><td><b>Fase 100</b> (Wyvern)</td><td>418.368 vida · 16.011 ataque</td><td>35.622.929 vida · 110.911 ataque</td><td>3.419.361.677 vida · 923.481 ataque</td><td>328.216.459.275 vida · 7.686.770 ataque</td></tr></tbody></table></div></section>
-<section id="premios"><h2>O que muda nos prêmios</h2><ul><li>Ouro e XP maiores: a fase 1 de uma dificuldade rende mais que a fase 100 da anterior.</li><li>Toda peça de equipamento cai no <b>nível máximo</b> (o teto de hoje) em Difícil, Pesadelo e Inferno.</li><li>Épico e Lendário ficam mais prováveis: Difícil 2x / 3x, Pesadelo 2,5x / 4x, Inferno 3x / 5x (Épico / Lendário).</li><li>Os <b>materiais</b> sobem de grau: Normal Comum a Raro; Difícil Incomum a Épico; Pesadelo Raro a Lendário; Inferno Épico a Imortal.</li><li>O <b>Imortal</b> cai dos baús (bem raro) a partir do Pesadelo e o <b>Místico</b> só do Baú do Ato no Pesadelo e no Inferno.</li><li>Os prêmios de <b>primeira vitória</b> dos chefes (Éter, Relíquia) valem só na Normal. A 1ª vitória de cada fase em qualquer dificuldade conta para missões.</li></ul></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<section id="forca"><h2>Força dos monstros comuns</h2><p>Vida e ataque de um monstro comum (o mesmo monstro em cada dificuldade):</p><div class="scroll"><table class=""><thead><tr><th>Fase</th><th>Normal</th><th>Difícil</th><th>Pesadelo</th><th>Inferno</th></tr></thead><tbody><tr><td><b>Fase 1</b> (Goblin)</td><td>40 vida · 6 ataque</td><td>60.984 vida · 3.397 ataque</td><td>6.494.400 vida · 28.268 ataque</td><td>54.093.600 vida · 235.309 ataque</td></tr><tr><td><b>Fase 25</b> (Goblin)</td><td>1.758 vida · 110 ataque</td><td>756.612 vida · 10.506 ataque</td><td>22.876.088 vida · 87.483 ataque</td><td>82.414.757 vida · 728.166 ataque</td></tr><tr><td><b>Fase 50</b> (Esqueleto)</td><td>7.577 vida · 859 ataque</td><td>1.614.223 vida · 19.675 ataque</td><td>22.747.011 vida · 163.820 ataque</td><td>82.758.310 vida · 1.363.585 ataque</td></tr><tr><td><b>Fase 75</b> (Orc)</td><td>46.857 vida · 4.782 ataque</td><td>10.272.623 vida · 52.974 ataque</td><td>62.180.875 vida · 441.061 ataque</td><td>231.848.486 vida · 3.671.244 ataque</td></tr><tr><td><b>Fase 100</b> (Wyvern)</td><td>196.405 vida · 16.011 ataque</td><td>35.622.929 vida · 110.911 ataque</td><td>97.129.528 vida · 923.481 ataque</td><td>371.158.033 vida · 7.686.770 ataque</td></tr></tbody></table></div></section>
+<section id="nivel"><h2>Nível dos monstros</h2><p>Cada dificuldade tem a sua faixa de <b>nível de monstro</b>. O nível sobe em linha reta da fase 1 à fase 100. Ele decide a <b>XP</b> de cada abate e o <b>nível das peças</b> que caem.</p><div class="scroll"><table class=""><thead><tr><th>Dificuldade</th><th>Fase 1</th><th>Fase 100</th></tr></thead><tbody><tr><td>Normal</td><td>1</td><td>32</td></tr><tr><td>Difícil</td><td>33</td><td>52</td></tr><tr><td>Pesadelo</td><td>53</td><td>77</td></tr><tr><td>Inferno</td><td>78</td><td>95</td></tr></tbody></table></div><p>Torre de Aiskar e Masmorras usam sempre os níveis da Normal.</p></section>
+<section id="premios"><h2>O que muda nos prêmios</h2><ul><li>Ouro e XP maiores: a fase 1 de uma dificuldade rende mais que a fase 100 da anterior.</li><li>A peça de equipamento cai no <b>nível do monstro</b>. Como o nível já passa de 32 no Difícil, as peças de lá têm a força cheia (veja <a href="../equipamentos/equipamentos.html#nivel">Nível da peça</a>).</li><li>Épico e Lendário ficam mais prováveis: Difícil 2x / 3x, Pesadelo 2,5x / 4x, Inferno 3x / 5x (Épico / Lendário).</li><li>Os <b>materiais</b> sobem de grau: Normal Comum a Raro; Difícil Incomum a Épico; Pesadelo Raro a Lendário; Inferno Épico a Imortal.</li><li>O <b>Imortal</b> cai dos baús (bem raro) a partir do Pesadelo e o <b>Místico</b> só do Baú do Ato no Pesadelo e no Inferno.</li><li><b>Primeira vitória:</b> o chefe de região (50 Éter) e o Vórax (100 Éter) pagam de novo na 1ª vitória de cada dificuldade. O guardião (10 Éter) e a Relíquia valem só uma vez, na Normal. A 1ª vitória de cada fase em qualquer dificuldade conta para missões e Contratos.</li></ul></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../aventura/chefes.html"><small>← Anterior</small><b>Guardiões e chefes</b></a><a class="prox" href="../aventura/elementos.html"><small>Próxima →</small><b>Elementos e Quebra de guarda</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#como-abrir">Como abrir</a><a href="#forca">Força dos monstros comuns</a><a href="#nivel">Nível dos monstros</a><a href="#premios">O que muda nos prêmios</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

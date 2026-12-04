@@ -5,33 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bolsa, inventário e Armazém · Wiki de Velárdia Saga</title>
 <meta name="description" content="Onde o jogo guarda peças, itens e materiais, e quanto cabe em cada lugar.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Bolsa, inventário e Armazém · Wiki de Velárdia Saga">
+<meta property="og:description" content="Onde o jogo guarda peças, itens e materiais, e quanto cabe em cada lugar.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#6fa8ff">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,39 +46,48 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff" open><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
-<a href="../equipamentos/bolsa-e-armazem.html" class="atual">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+<a href="../equipamentos/bolsa-e-armazem.html" class="atual" aria-current="page">Bolsa, inventário e Armazém</a>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Equipamentos</p><div class="tag">Equipamentos</div><h1>Bolsa, inventário e Armazém</h1><p class="lead">Onde o jogo guarda peças, itens e materiais, e quanto cabe em cada lugar.</p><section id="lugares"><h2>Os 3 lugares</h2><h3>Bolsa de peças</h3><p>Guarda as peças de equipamento. Começa com <b>100 espaços</b>. Dá para ampliar de 10 em 10 por <b>200 Éter</b> (com confirmação), até 20 compras.</p><h3>Inventário de itens</h3><p>Guarda consumíveis, materiais, baús e chaves. Começa com <b>60 espaços</b>; cada pilha ocupa 1 espaço. Dá para ampliar 10 espaços por <b>200 Éter</b>, até o máximo de 160. Consumíveis: até 99 por espaço; materiais: até 10; chaves e baús: sem limite, 1 espaço por tipo. <b>Moedas e itens de moeda não ocupam espaço.</b> Abra pelo menu de atalhos, em <i>Inventário</i>, com filtros Tudo, Moedas, Materiais, Consumíveis, Baús e Chaves.</p><h3>Armazém</h3><p>Um depósito extra no menu de atalhos, com <b>4 abas de 50 espaços</b>. A aba 1 vem aberta; a aba 2 abre ao <b>vencer o Vórax</b>; as abas 3 e 4 custam <b>500 Éter</b> cada. Para guardar toque no item e use <i>Guardar no Armazém</i> (ou <i>Guardar tudo</i> no rodapé); para pegar use <i>Levar à Bolsa</i>. O que está no Armazém não conta para usar nem gastar, <b>mas a Forja usa os materiais de lá sem tirar</b>.</p><p>Peças de equipamento entram no Armazém <b>só à mão</b> (e só as da Bolsa, não as vestidas); cada uma ocupa 1 espaço, mantém refino, encaixes e cadeado e não conta para o Poder enquanto guardada.</p></section>
-<section id="cheio"><h2>Quando enche</h2><p>O que não cabe na Bolsa vai sozinho para o Armazém. Com tudo cheio, o jogador <b>não ganha o que sobrou</b> (nada vira Ouro), com um aviso na luta e um losango no atalho do Armazém. Prêmios coletados só entram se couberem; uma compra paga entra sempre na Bolsa.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/luta_novos_menu_armazem.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Equipamentos</p><h1>Bolsa, inventário e Armazém</h1><p class="lead">Onde o jogo guarda peças, itens e materiais, e quanto cabe em cada lugar.</p></div></div><section id="lugares"><h2>Os 3 lugares</h2><h3>Bolsa de peças</h3><p>Guarda as peças de equipamento. Começa com <b>100 espaços</b>. Dá para ampliar de 10 em 10 por <b>200 Éter</b> (com confirmação), até 20 compras.</p><h3>Inventário de itens</h3><p>Guarda consumíveis, materiais, baús e chaves. Começa com <b>60 espaços</b>; cada pilha ocupa 1 espaço. Dá para ampliar 10 espaços por <b>200 Éter</b>, até o máximo de 160. Consumíveis: até 99 por espaço; materiais: até 10; chaves e baús: sem limite, 1 espaço por tipo. <b>Moedas e itens de moeda não ocupam espaço.</b> Abra pelo menu de atalhos, em <i>Inventário</i>, com filtros Tudo, Moedas, Materiais, Consumíveis, Baús e Chaves.</p><h3>Armazém</h3><p>Um depósito extra no menu de atalhos, com <b>4 abas de 50 espaços</b>. A aba 1 vem aberta; a aba 2 abre ao <b>vencer o Vórax</b>; as abas 3 e 4 custam <b>500 Éter</b> cada. Para guardar toque no item e use <i>Guardar no Armazém</i> (ou <i>Guardar tudo</i> no rodapé); para pegar use <i>Levar à Bolsa</i>. O que está no Armazém não conta para usar nem gastar, <b>mas a Forja usa os materiais de lá sem tirar</b>.</p><p>Peças de equipamento entram no Armazém <b>só à mão</b> (e só as da Bolsa, não as vestidas); cada uma ocupa 1 espaço, mantém refino, encaixes e cadeado e não conta para o Poder enquanto guardada.</p></section>
+<section id="cheio"><h2>Quando enche</h2><p>O que não cabe na Bolsa vai sozinho para o Armazém. Com tudo cheio, o jogador <b>não ganha o que sobrou</b> (nada vira Ouro), com um aviso na luta e um losango no atalho do Armazém. Prêmios coletados só entram se couberem; uma compra paga entra sempre na Bolsa.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../equipamentos/materiais.html"><small>← Anterior</small><b>Materiais e encaixes</b></a><a class="prox" href="../pets/pets.html"><small>Próxima →</small><b>Pets: como funcionam</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>
