@@ -5,33 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moedas e recursos · Wiki de Velárdia Saga</title>
 <meta name="description" content="Ouro, Éter, Essência de pet, Medalha de Masmorra e as demais moedas.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Moedas e recursos · Wiki de Velárdia Saga">
+<meta property="og:description" content="Ouro, Éter, Essência de pet, Medalha de Masmorra e as demais moedas.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#ffd24a">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,39 +46,48 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
-<a href="../economia/moedas.html" class="atual">Moedas e recursos</a>
+</details>
+<details class="grp" style="--cor:#ffd24a" open><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
+<a href="../economia/moedas.html" class="atual" aria-current="page">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Economia</p><div class="tag">Economia</div><h1>Moedas e recursos</h1><p class="lead">Ouro, Éter, Essência de pet, Medalha de Masmorra e as demais moedas.</p><section id="moedas"><h2>As moedas do jogo</h2><div class="card"><h3><img class="ic s" src="../img/icones_ouro.png" alt="" loading="lazy"> Ouro</h3><p>Vem <b>só de monstros</b> (na Aventura, no ganho offline e vendendo peças) e do Cofre de Ouro. Gasta-se na <a href="../heroi/ascensao.html">Ascensão</a>, nas poções, na Forja e no Mercado do Viajante. <b>O Ouro gasta direto, sem pedir confirmação.</b> Os custos em Ouro costumam ser contados em &quot;abates&quot;: quantos monstros do seu recorde você precisa matar para juntá-lo.</p></div><div class="card"><h3><img class="ic s" src="../img/icones_eter.png" alt="" loading="lazy"> Éter</h3><p>É a <b>moeda da loja</b>. Vem de missões, conquistas, da primeira vitória sobre cada chefe, da Torre de Aiskar, do Evento de 7 dias, de convites e de compras. Compra tempo e conveniência (veja <a href="loja.html">Loja</a>). Tudo que gasta Éter pede <b>confirmação</b>.</p></div><div class="card"><h3>Essência de pet</h3><p>Recurso só dos pets: vem de pets repetidos e de prêmios. Sobe o rank de qualquer pet. Veja <a href="../pets/pets.html">Pets</a>.</p></div><div class="card"><h3>Medalha de Masmorra</h3><p>Vem do <a href="../modos/masmorras.html">Salão dos Ecos</a> e se gasta na Loja das Masmorras.</p></div><div class="card"><h3>Cristais da Expedição</h3><p>Cristal Bruto, Lapidado e de Refino: vêm da <a href="../modos/expedicao.html">Expedição</a> e servem para o refino das peças.</p></div><div class="card"><h3>Marca do Patrono</h3><p>Cada real gasto dá 1 Marca, que nunca vence. A aba do Patrono e as Marcas ficam <b>escondidas</b> no lançamento (o saldo é guardado).</p></div></section>
-<section id="confirmacao"><h2>Regra de confirmação</h2><p>Tudo que gasta <b>pontos, materiais, Éter ou fragmentos</b> pede confirmação antes. Só o Ouro gasta direto.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/luta_novos_luta_eter.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Economia</p><h1>Moedas e recursos</h1><p class="lead">Ouro, Éter, Essência de pet, Medalha de Masmorra e as demais moedas.</p></div></div><section id="moedas"><h2>As moedas do jogo</h2><div class="card"><h3><img class="ic s" src="../img/ouro.png" alt="" loading="lazy"> Ouro</h3><p>Vem <b>só de monstros</b> (na Aventura, no ganho offline e vendendo peças) e do Cofre de Ouro. Gasta-se na <a href="../heroi/ascensao.html">Ascensão</a>, nas poções, na Forja e no Mercado do Viajante. <b>O Ouro gasta direto, sem pedir confirmação.</b> Os custos em Ouro costumam ser contados em &quot;abates&quot;: quantos monstros do seu recorde você precisa matar para juntá-lo.</p></div><div class="card"><h3><img class="ic s" src="../img/eter.png" alt="" loading="lazy"> Éter</h3><p>É a <b>moeda da loja</b>. Vem de missões, conquistas, da primeira vitória sobre cada chefe, da Torre de Aiskar, do Evento de 7 dias, de convites e de compras. Compra tempo e conveniência (veja <a href="loja.html">Loja</a>). Tudo que gasta Éter pede <b>confirmação</b>.</p></div><div class="card"><h3>Essência de pet</h3><p>Recurso só dos pets: vem de pets repetidos e de prêmios. Sobe o rank de qualquer pet. Veja <a href="../pets/pets.html">Pets</a>.</p></div><div class="card"><h3>Medalha de Masmorra</h3><p>Vem do <a href="../modos/masmorras.html">Salão dos Ecos</a> e se gasta na Loja das Masmorras.</p></div><div class="card"><h3>Cristais da Expedição</h3><p>Cristal Bruto, Lapidado e de Refino: vêm da <a href="../modos/expedicao.html">Expedição</a> e servem para o refino das peças.</p></div><div class="card"><h3>Página de Técnica</h3><p>Vem <b>só do <a href="../modos/chefe-da-semana.html">Chefe da Semana</a></b> e serve para o <b>Despertar</b> das habilidades (veja <a href="../heroi/habilidades.html">Habilidades</a>).</p></div></section>
+<section id="confirmacao"><h2>Regra de confirmação</h2><p>Tudo que gasta <b>Éter, Essência de pet, Páginas de Técnica, materiais ou Cristais</b> pede confirmação antes. Só o Ouro gasta direto.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../modos/ranking.html"><small>← Anterior</small><b>Ranking da Torre</b></a><a class="prox" href="../economia/loja.html"><small>Próxima →</small><b>Loja, passes e anúncios</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

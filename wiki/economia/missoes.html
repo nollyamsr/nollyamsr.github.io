@@ -4,34 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Missões, Contratos e Conquistas · Wiki de Velárdia Saga</title>
-<meta name="description" content="Diárias, semanais, Contratos, Conquistas, Baús Diário e Semanal e títulos.">
+<meta name="description" content="Diárias, semanais, Contratos, Baús Diário e Semanal e a primeira vitória.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Missões, Contratos e Conquistas · Wiki de Velárdia Saga">
+<meta property="og:description" content="Diárias, semanais, Contratos, Baús Diário e Semanal e a primeira vitória.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#ffd24a">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,44 +46,53 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a" open><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
-<a href="../economia/missoes.html" class="atual">Missões, Contratos e Conquistas</a>
+<a href="../economia/missoes.html" class="atual" aria-current="page">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Economia</p><div class="tag">Economia</div><h1>Missões, Contratos e Conquistas</h1><p class="lead">Diárias, semanais, Contratos, Conquistas, Baús Diário e Semanal e títulos.</p><nav class="ind"><a href="#diarias">Missões diárias</a><a href="#semanais">Missões semanais e Baú Semanal</a><a href="#contratos">Contratos</a><a href="#quadro">Quadro do dia</a><a href="#conquistas">Conquistas, Metas e Façanhas</a><a href="#primeira-vitoria">Primeira vitória</a></nav>
-<section id="diarias"><h2>Missões diárias</h2><p>Abrem na <b>fase 8</b>. Toda manhã (meia-noite de Brasília) a lista renova. Elas pedem coisas como: derrotar 300 monstros, vencer um chefe, fazer a Subida do dia na Torre, mandar uma Expedição e melhorar uma habilidade. Completando 5, você abre o <b>Baú Diário</b>.</p></section>
-<section id="semanais"><h2>Missões semanais e Baú Semanal</h2><p>Abrem na <b>fase 20</b> e renovam toda <b>segunda-feira</b>. Somam pontos da semana e abrem o <b>Baú Semanal</b> (Éter).</p></section>
-<section id="contratos"><h2>Contratos</h2><p>Abrem na <b>fase 20</b>. A cada semana o jogo oferece <b>6 Contratos</b> e você escolhe <b>3</b>. Os de tipo <b>automático</b> contam sozinhos; os outros pedem que você faça algo (por exemplo, abater monstros, subir andares na Torre, forjar). Cada Contrato paga Éter ao ser completo.</p></section>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/luta_novos_menu_missoes.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Economia</p><h1>Missões, Contratos e Conquistas</h1><p class="lead">Diárias, semanais, Contratos, Baús Diário e Semanal e a primeira vitória.</p></div></div><nav class="ind" aria-label="Nesta página"><a href="#diarias">Missões diárias</a><a href="#semanais">Missões semanais e Baú Semanal</a><a href="#contratos">Contratos</a><a href="#quadro">Quadro do dia</a><a href="#conquistas">Conquistas e Façanhas</a><a href="#primeira-vitoria">Primeira vitória</a></nav>
+<section id="diarias"><h2>Missões diárias</h2><p>Abrem na <b>fase 8</b>. A lista renova à meia-noite de Brasília. Cada diária cumprida paga <b>2 Éter na hora</b>. Completando 5, você abre o <b>Baú Diário</b> (10 Éter). As diárias de modos que você ainda não abriu só aparecem depois.</p><ul><li>Derrotar 300 monstros</li><li>Vencer 1 chefe ou guardião</li><li>Subir pelo menos 1 andar na Torre de Aiskar</li><li>Recolher 1 Expedição</li><li>Abrir 5 baús</li><li>Melhorar algo (Ascensão, Forja ou refino)</li><li>Desafiar o Chefe da Semana</li></ul></section>
+<section id="semanais"><h2>Missões semanais e Baú Semanal</h2><p>Abrem na <b>fase 20</b> e renovam toda <b>segunda-feira</b>. Somam pontos da semana e abrem o <b>Baú Semanal</b> (60 Éter).</p></section>
+<section id="contratos"><h2>Contratos</h2><p>Abrem na <b>fase 20</b>. A cada semana o jogo oferece <b>6 Contratos</b> e você escolhe <b>3</b>. Os que andam sozinhos jogando pagam menos; os que pedem a sua mão (Torre, Expedição, Forja, refino, Fundir) pagam mais. Todos pagam em Éter.</p></section>
 <section id="quadro"><h2>Quadro do dia</h2><p>No Acampamento, o <b>Quadro do dia</b> lista as coisas do dia: Presente do dia, Missões do dia, Masmorras (chaves grátis) e Chefe da Semana. Com todas as linhas feitas abre o <b>Baú Diário</b>. Cada linha leva ao lugar certo.</p></section>
-<section id="conquistas"><h2>Conquistas, Metas e Façanhas</h2><p>As <b>Conquistas</b> são metas de longo prazo (andar da Torre, abates, nível, baús abertos...). Cada degrau paga Éter e os grandes marcos dão um <b>título</b>. As <b>Metas</b> repetem, com a meta dobrando a cada vez. As <b>Façanhas</b> são desafios especiais, como vencer um chefe sem perder vida ou usar um caminho de habilidade diferente.</p><p>O título que você equipa aparece no seu cartão e no <a href="../modos/ranking.html">Ranking</a>.</p></section>
-<section id="primeira-vitoria"><h2>Primeira vitória</h2><p>Vencer um chefe <b>pela primeira vez</b>, em cada dificuldade, paga Éter na hora: <b>10</b> pelo guardião, <b>50</b> pelo chefe de região e <b>100</b> pelo Vórax.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<section id="conquistas"><h2>Conquistas e Façanhas</h2><p>As <b>Conquistas</b> são metas de longo prazo (fases, Torre, abates, nível, pets, Forja...). Cada degrau paga Éter e os grandes marcos dão um <b>título</b>. As <b>Façanhas</b> são desafios especiais, como vencer um chefe de região quase sem perder vida ou sem pet na luta. Ficam na aba Missões, em <b>Méritos</b>. A lista completa está em <a href="conquistas.html">Conquistas e Façanhas</a>.</p><p>O título que você equipa aparece no seu cartão e no <a href="../modos/ranking.html">Ranking</a>.</p></section>
+<section id="primeira-vitoria"><h2>Primeira vitória</h2><p>Vencer um chefe <b>pela primeira vez</b> paga Éter na hora: <b>10</b> por guardião (uma vez, na Normal), <b>50</b> por chefe de região e <b>100</b> pelo Vórax. Chefe de região e Vórax pagam de novo na primeira vitória de <b>cada dificuldade</b>. As fases comuns não pagam Éter: o prêmio delas é o Baú de Chefe.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../economia/loja.html"><small>← Anterior</small><b>Loja, passes e anúncios</b></a><a class="prox" href="../economia/conquistas.html"><small>Próxima →</small><b>Conquistas e Façanhas</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#diarias">Missões diárias</a><a href="#semanais">Missões semanais e Baú Semanal</a><a href="#contratos">Contratos</a><a href="#quadro">Quadro do dia</a><a href="#conquistas">Conquistas e Façanhas</a><a href="#primeira-vitoria">Primeira vitória</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

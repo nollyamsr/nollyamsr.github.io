@@ -4,34 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wiki de Velárdia Saga</title>
-<meta name="description" content="A Wiki oficial de Velárdia Saga: sistemas, habilidades, monstros, chefes, equipamentos e economia.">
+<meta name="description" content="A Wiki oficial de Velárdia Saga: sistemas, habilidades, pets, monstros, chefes, equipamentos e economia.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Wiki de Velárdia Saga">
+<meta property="og:description" content="A Wiki oficial de Velárdia Saga: sistemas, habilidades, pets, monstros, chefes, equipamentos e economia.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icone_192.png">
 <link rel="stylesheet" href="wiki.css">
 </head>
-<body>
+<body class="inicio" style="--cor:#f2c14e">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="index.html"><img src="img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="index.html" class="atual">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini atual" href="index.html"><img class="ic m" src="img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="heroi/atributos.html">Atributos e status</a>
 <a href="heroi/poder.html">Poder</a>
-<a href="heroi/niveis.html">Níveis e pontos</a>
+<a href="heroi/niveis.html">Níveis e XP</a>
 <a href="heroi/ascensao.html">Ascensão</a>
 <a href="heroi/reliquias.html">Relíquias</a>
-<a href="heroi/classes.html">Classes, armas e caminhos</a>
-<a href="heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="heroi/classes.html">Classes e armas</a>
+<a href="heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="aventura/aventura.html">Como funciona a Aventura</a>
 <a href="aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="aventura/fases.html">Tabela das 100 fases</a>
@@ -40,99 +46,118 @@
 <a href="aventura/dificuldades.html">Dificuldades</a>
 <a href="aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="equipamentos/baus.html">Baús e drops</a>
 <a href="equipamentos/forja.html">Forja de Ardak</a>
 <a href="equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="pets/pets.html">Pets: como funcionam</a>
 <a href="pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="modos/expedicao.html">Expedição</a>
 <a href="modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="economia/moedas.html">Moedas e recursos</a>
 <a href="economia/loja.html">Loja, passes e anúncios</a>
 <a href="economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="ajuda/configuracoes.html">Configurações</a>
 <a href="ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<div class="tag">Wiki oficial · versão 0.2.0</div>
-<h1>Wiki de Velárdia Saga</h1>
-<p class="lead">Tudo sobre o jogo em português simples: como cada sistema funciona, as habilidades, os monstros, os chefes, os equipamentos e a economia. Use a busca no alto para achar qualquer palavra.</p>
-<div class="tip mudar"><b>Pode mudar:</b> o jogo está em teste. Os números vêm direto do jogo, mas o balanceamento (principalmente Pesadelo, Inferno e atributos) ainda está sendo ajustado.</div>
-<div class="cat"><h2>Começar</h2><p>O que é o jogo, primeiros passos e dúvidas comuns.</p><div class="grade">
-<a class="cartao row" href="comecar/o-que-e-o-jogo.html"><img class="ic s" src="img/icones_gm_mundo.png" alt="" loading="lazy"><div><b>O que é Velárdia Saga</b><small>Uma apresentação do jogo, do mundo e de como se joga.</small></div></a>
-<a class="cartao row" href="comecar/primeiros-passos.html"><img class="ic s" src="img/icones_gm_mundo.png" alt="" loading="lazy"><div><b>Primeiros passos</b><small>A tela, a luta, o Acampamento e o que abre em cada fase.</small></div></a>
-</div></div>
-<div class="cat"><h2>Herói</h2><p>Atributos, Poder, níveis, Ascensão, Relíquias e todas as habilidades.</p><div class="grade">
-<a class="cartao row" href="heroi/atributos.html"><img class="ic s" src="img/itens_estrela.png" alt="" loading="lazy"><div><b>Atributos e status</b><small>Os 6 atributos, o que cada ponto dá, os status finais, tetos e como a Defesa funciona.</small></div></a>
-<a class="cartao row" href="heroi/poder.html"><img class="ic s" src="img/icones_espada_uma_mao.png" alt="" loading="lazy"><div><b>Poder</b><small>O número que resume a força do herói e o Poder recomendado de cada chefe.</small></div></a>
-<a class="cartao row" href="heroi/niveis.html"><img class="ic s" src="img/itens_estrela.png" alt="" loading="lazy"><div><b>Níveis e pontos</b><small>Como o XP funciona, quantos pontos cada nível dá e o teto do nível 100.</small></div></a>
-<a class="cartao row" href="heroi/ascensao.html"><img class="ic s" src="img/icones_bencao.png" alt="" loading="lazy"><div><b>Ascensão</b><small>Melhorias permanentes pagas com Ouro, abertas pela Torre de Aiskar.</small></div></a>
-<a class="cartao row" href="heroi/reliquias.html"><img class="ic s" src="img/itens_fragmento_reliquia.png" alt="" loading="lazy"><div><b>Relíquias</b><small>As 4 Relíquias dos chefes de região, o que cada uma muda na luta e o artefato.</small></div></a>
-<a class="cartao row" href="heroi/classes.html"><img class="ic s" src="img/icones_espada_uma_mao.png" alt="" loading="lazy"><div><b>Classes, armas e caminhos</b><small>O Espadachim, os estilos de arma e os 3 caminhos com suas Insígnias.</small></div></a>
-<a class="cartao row" href="heroi/habilidades.html"><img class="ic s" src="img/icones_habilidades_golpe_forte.png" alt="" loading="lazy"><div><b>Habilidades (lista completa)</b><small>Todas as 22 habilidades do Espadachim, em uma tabela, com atalho para cada caminho.</small></div></a>
-<a class="cartao row" href="heroi/habilidades-comuns.html"><img class="ic s" src="img/icones_habilidades_corte_giratorio.png" alt="" loading="lazy"><div><b>Habilidades: Comuns</b><small>Habilidades que servem a qualquer estilo de luta. Não rendem Insígnias, mas podem ser usadas junto com as de qualquer caminho.</small></div></a>
-<a class="cartao row" href="heroi/habilidades-baluarte.html"><img class="ic s" src="img/icones_habilidades_investida.png" alt="" loading="lazy"><div><b>Habilidades: Baluarte</b><small>Aguenta firme, atordoa e devolve cada golpe.</small></div></a>
-<a class="cartao row" href="heroi/habilidades-duelista.html"><img class="ic s" src="img/icones_habilidades_estocada_tripla.png" alt="" loading="lazy"><div><b>Habilidades: Duelista</b><small>Golpes rápidos, um atrás do outro, em busca do crítico.</small></div></a>
-<a class="cartao row" href="heroi/habilidades-colosso.html"><img class="ic s" src="img/icones_habilidades_golpe_forte.png" alt="" loading="lazy"><div><b>Habilidades: Colosso</b><small>Poucos golpes, mas cada um racha o chão.</small></div></a>
-</div></div>
-<div class="cat"><h2>Aventura</h2><p>As 100 fases do Ato 1, regiões, monstros, chefes, dificuldades e elementos.</p><div class="grade">
-<a class="cartao row" href="aventura/aventura.html"><img class="ic s" src="img/luta_novos_luta_mapa.png" alt="" loading="lazy"><div><b>Como funciona a Aventura</b><small>Fases, abates, chefe de fase, guardiões, Mapa e o que abre em cada fase.</small></div></a>
-<a class="cartao row" href="aventura/regioes.html"><img class="ic s" src="img/luta_novos_luta_mapa.png" alt="" loading="lazy"><div><b>As 4 regiões do Ato 1</b><small>Vila em Cinzas, Ruínas do Velho Reino, Mata Antiga e Pico dos Dragões: fases, monstros e chefes.</small></div></a>
-<a class="cartao row" href="aventura/fases.html"><img class="ic s" src="img/luta_novos_luta_mapa.png" alt="" loading="lazy"><div><b>Tabela das 100 fases</b><small>Fase por fase: região, abates, o chefe e o que ele tem de vida, ataque, Ouro e XP (Normal).</small></div></a>
-<a class="cartao row" href="aventura/monstros.html"><img class="ic s" src="img/itens_conversor_fogo.png" alt="" loading="lazy"><div><b>Monstros</b><small>Todos os monstros comuns do Ato 1: elemento, papel, golpe especial e como a força cresce.</small></div></a>
-<a class="cartao row" href="aventura/chefes.html"><img class="ic s" src="img/itens_conversor_fogo.png" alt="" loading="lazy"><div><b>Guardiões e chefes</b><small>Os 4 guardiões, os 3 chefes de região e o Vórax: golpes, fases da luta, fraqueza e Relíquias.</small></div></a>
-<a class="cartao row" href="aventura/dificuldades.html"><img class="ic s" src="img/itens_estrela.png" alt="" loading="lazy"><div><b>Dificuldades</b><small>Normal, Difícil, Pesadelo e Inferno: as mesmas 100 fases com monstros mais fortes e prêmios melhores.</small></div></a>
-<a class="cartao row" href="aventura/elementos.html"><img class="ic s" src="img/itens_conversor_fogo.png" alt="" loading="lazy"><div><b>Elementos e Quebra de guarda</b><small>O ciclo dos elementos, os Conversores e a barra de guarda dos chefes.</small></div></a>
-<a class="cartao row" href="aventura/bestiario.html"><img class="ic s" src="img/luta_novos_luta_bestiario.png" alt="" loading="lazy"><div><b>Bestiário</b><small>O registro de cada monstro e chefe: marcos de abates, bônus permanentes e o que você descobre.</small></div></a>
-</div></div>
-<div class="cat"><h2>Equipamentos</h2><p>Peças, graus, baús, Forja de Ardak, materiais e Armazém.</p><div class="grade">
-<a class="cartao row" href="equipamentos/equipamentos.html"><img class="ic s" src="img/icones_espada_uma_mao.png" alt="" loading="lazy"><div><b>Equipamentos: peças, graus e status</b><small>Os 10 espaços, as 7 raridades, o status de cada peça e como o nível dela funciona.</small></div></a>
-<a class="cartao row" href="equipamentos/baus.html"><img class="ic s" src="img/luta_novos_bau_chefe.png" alt="" loading="lazy"><div><b>Baús e drops</b><small>Os 3 baús da luta, quando caem, como abrem e que peças e materiais saem deles.</small></div></a>
-<a class="cartao row" href="equipamentos/forja.html"><img class="ic s" src="img/icones_ui_bigorna.png" alt="" loading="lazy"><div><b>Forja de Ardak</b><small>Fundir, Forjar, Encaixar, Derreter e Refinar: tudo da Forja, com as chances.</small></div></a>
-<a class="cartao row" href="equipamentos/materiais.html"><img class="ic s" src="img/icones_material_garra.png" alt="" loading="lazy"><div><b>Materiais e encaixes</b><small>Os 65 materiais de monstro: o que dão em arma, armadura e acessório, Domínio e Encaixes ligados.</small></div></a>
-<a class="cartao row" href="equipamentos/bolsa-e-armazem.html"><img class="ic s" src="img/luta_novos_menu_armazem.png" alt="" loading="lazy"><div><b>Bolsa, inventário e Armazém</b><small>Onde o jogo guarda peças, itens e materiais, e quanto cabe em cada lugar.</small></div></a>
-</div></div>
-<div class="cat"><h2>Pets</h2><p>Ovos, ranks, Essência, Marca e todos os pets.</p><div class="grade">
-<a class="cartao row" href="pets/pets.html"><img class="ic s" src="img/icones_gm_pets.png" alt="" loading="lazy"><div><b>Pets: como funcionam</b><small>Um pet na luta, rank D a SS, nível, Essência e Marca.</small></div></a>
-<a class="cartao row" href="pets/ovos.html"><img class="ic s" src="img/icones_gm_pets.png" alt="" loading="lazy"><div><b>Ovos e a barra de cada região</b><small>Como conseguir pets: a barra de ovo de cada região e as chances.</small></div></a>
-<a class="cartao row" href="pets/todos-os-pets.html"><img class="ic s" src="img/icones_gm_pets.png" alt="" loading="lazy"><div><b>Todos os pets</b><small>A lista completa: raridade, elemento, habilidade, Marca e de onde vem.</small></div></a>
-</div></div>
-<div class="cat"><h2>Modos de jogo</h2><p>Torre de Aiskar, Masmorras, Chefe da Semana, Expedição e Ranking.</p><div class="grade">
-<a class="cartao row" href="modos/torre-de-aiskar.html"><img class="ic s" src="img/icones_gm_torre.png" alt="" loading="lazy"><div><b>Torre de Aiskar</b><small>Subir andar por andar, guardiões, Bênçãos, regras especiais e prêmios.</small></div></a>
-<a class="cartao row" href="modos/masmorras.html"><img class="ic s" src="img/icones_chave_cofre.png" alt="" loading="lazy"><div><b>Masmorras: Cofre de Ouro e Salão dos Ecos</b><small>Cofre de Ouro, Salão dos Ecos, chaves, Medalha, Pactos e a Loja das Masmorras.</small></div></a>
-<a class="cartao row" href="modos/chefe-da-semana.html"><img class="ic s" src="img/icones_ui_chefe.png" alt="" loading="lazy"><div><b>Chefe da Semana</b><small>Uma barra de vida que dura a semana e prêmios por marcos.</small></div></a>
-<a class="cartao row" href="modos/expedicao.html"><img class="ic s" src="img/icones_ui_expedicao.png" alt="" loading="lazy"><div><b>Expedição</b><small>Mande um pet em viagem de 2, 4 ou 8 horas e traga Cristais para o refino.</small></div></a>
-<a class="cartao row" href="modos/ranking.html"><img class="ic s" src="img/icones_gm_torre.png" alt="" loading="lazy"><div><b>Ranking da Torre</b><small>O placar do Google Play Games, abas Semana e De sempre.</small></div></a>
-</div></div>
-<div class="cat"><h2>Economia</h2><p>Moedas, Loja, passes, Missões, conquistas e eventos.</p><div class="grade">
-<a class="cartao row" href="economia/moedas.html"><img class="ic s" src="img/icones_eter.png" alt="" loading="lazy"><div><b>Moedas e recursos</b><small>Ouro, Éter, Essência de pet, Medalha de Masmorra e as demais moedas.</small></div></a>
-<a class="cartao row" href="economia/loja.html"><img class="ic s" src="img/icones_gm_loja.png" alt="" loading="lazy"><div><b>Loja, passes e anúncios</b><small>O que se compra com dinheiro e com Éter, e como funcionam os vídeos.</small></div></a>
-<a class="cartao row" href="economia/missoes.html"><img class="ic s" src="img/icones_aba_missoes.png" alt="" loading="lazy"><div><b>Missões, Contratos e Conquistas</b><small>Diárias, semanais, Contratos, Conquistas, Baús Diário e Semanal e títulos.</small></div></a>
-<a class="cartao row" href="economia/eventos-e-presentes.html"><img class="ic s" src="img/icones_ui_presente.png" alt="" loading="lazy"><div><b>Evento de 7 dias, presentes e convites</b><small>Evento de 7 dias, Presente do dia, Convites e a Bênção da Aurora.</small></div></a>
-<a class="cartao row" href="economia/itens.html"><img class="ic s" src="img/icones_inventario.png" alt="" loading="lazy"><div><b>Catálogo de itens</b><small>Moedas, consumíveis, chaves e baús do jogo.</small></div></a>
-</div></div>
-<div class="cat"><h2>Ajuda</h2><p>Configurações, glossário e perguntas frequentes.</p><div class="grade">
-<a class="cartao row" href="ajuda/configuracoes.html"><img class="ic s" src="img/icones_gm_configuracoes.png" alt="" loading="lazy"><div><b>Configurações</b><small>FPS, modo descanso, som, idioma, notificações, conta e privacidade.</small></div></a>
-<a class="cartao row" href="ajuda/perguntas-frequentes.html"><img class="ic s" src="img/icones_gm_configuracoes.png" alt="" loading="lazy"><div><b>Perguntas frequentes</b><small>Respostas curtas para as dúvidas mais comuns.</small></div></a>
-<a class="cartao row" href="ajuda/glossario.html"><img class="ic s" src="img/icones_inventario.png" alt="" loading="lazy"><div><b>Glossário</b><small>Os termos do jogo em ordem alfabética.</small></div></a>
-</div></div>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
-</main>
+<main id="conteudo">
+<section class="capa">
+<img class="logo" src="img/logo.webp" alt="Velárdia Saga" width="480" height="185">
+<p class="sub">Wiki oficial · versão 0.2.0</p>
+<p class="chamada">Tudo sobre o jogo em português simples: cada sistema, as habilidades, os pets, os monstros, os chefes e a economia.</p>
+<div class="busca grande"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
+<div class="atalhos">
+<a href="comecar/primeiros-passos.html"><img class="ic m" src="img/itens_bussola.png" alt="" loading="lazy"><span>Primeiros passos</span></a>
+<a href="heroi/habilidades.html"><img class="ic m" src="img/habilidades_golpe_forte.png" alt="" loading="lazy"><span>Habilidades</span></a>
+<a href="pets/todos-os-pets.html"><img class="ic m" src="img/pets_cervo_estelar_s.png" alt="" loading="lazy"><span>Todos os pets</span></a>
+<a href="aventura/fases.html"><img class="ic m" src="img/itens_estandarte.png" alt="" loading="lazy"><span>As 100 fases</span></a>
+<a href="aventura/chefes.html"><img class="ic m" src="img/missoes_chefe.png" alt="" loading="lazy"><span>Chefes</span></a>
+<a href="equipamentos/forja.html"><img class="ic m" src="img/missoes_forja.png" alt="" loading="lazy"><span>Forja</span></a>
+<a href="economia/loja.html"><img class="ic m" src="img/luta_novos_aba_ts_loja.png" alt="" loading="lazy"><span>Loja</span></a>
+</div></section>
+<p class="aviso-teste"><b>Jogo em teste:</b> os números vêm direto do jogo, mas o balanceamento ainda está sendo ajustado.</p>
+<h2 class="titulo-sec">Explore por assunto</h2><div class="cats">
+<section class="catc" style="--cor:#f2c14e"><a class="cab" href="comecar/o-que-e-o-jogo.html"><img class="ic g" src="img/itens_bussola.png" alt="" loading="lazy"><div><b>Começar</b><small>O que é o jogo, primeiros passos e dúvidas comuns.</small></div></a><ul>
+<li><a href="comecar/o-que-e-o-jogo.html"><img class="ic m" src="img/personagens_retratos_dragonete.png" alt="" loading="lazy"><span>O que é Velárdia Saga</span></a></li>
+<li><a href="comecar/primeiros-passos.html"><img class="ic m" src="img/itens_bussola.png" alt="" loading="lazy"><span>Primeiros passos</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#ff9a3c"><a class="cab" href="heroi/atributos.html"><img class="ic g" src="img/missoes_heroi.png" alt="" loading="lazy"><div><b>Herói</b><small>Atributos, Poder, níveis, Ascensão, Relíquias e todas as habilidades.</small></div></a><ul>
+<li><a href="heroi/atributos.html"><img class="ic m" src="img/missoes_heroi.png" alt="" loading="lazy"><span>Atributos e status</span></a></li>
+<li><a href="heroi/poder.html"><img class="ic m" src="img/luta_novos_luta_poder.png" alt="" loading="lazy"><span>Poder</span></a></li>
+<li><a href="heroi/niveis.html"><img class="ic m" src="img/itens_xp.png" alt="" loading="lazy"><span>Níveis e XP</span></a></li>
+<li><a href="heroi/ascensao.html"><img class="ic m" src="img/bencao.png" alt="" loading="lazy"><span>Ascensão</span></a></li>
+<li><a href="heroi/reliquias.html"><img class="ic m" src="img/itens_fragmento_reliquia.png" alt="" loading="lazy"><span>Relíquias</span></a></li>
+<li><a href="heroi/classes.html"><img class="ic m" src="img/personagens_retratos_espadachim_sem_fundo.png" alt="" loading="lazy"><span>Classes e armas</span></a></li>
+<li><a href="heroi/habilidades.html"><img class="ic m" src="img/habilidades_golpe_forte.png" alt="" loading="lazy"><span>Habilidades do Gladiador</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#ef6351"><a class="cab" href="aventura/aventura.html"><img class="ic g" src="img/missoes_aventura.png" alt="" loading="lazy"><div><b>Aventura</b><small>As 100 fases do Ato 1, regiões, monstros, chefes, dificuldades e elementos.</small></div></a><ul>
+<li><a href="aventura/aventura.html"><img class="ic m" src="img/missoes_aventura.png" alt="" loading="lazy"><span>Como funciona a Aventura</span></a></li>
+<li><a href="aventura/regioes.html"><img class="ic m" src="img/luta_novos_luta_mapa.png" alt="" loading="lazy"><span>As 4 regiões do Ato 1</span></a></li>
+<li><a href="aventura/fases.html"><img class="ic m" src="img/itens_estandarte.png" alt="" loading="lazy"><span>Tabela das 100 fases</span></a></li>
+<li><a href="aventura/monstros.html"><img class="ic m" src="img/missoes_cacada.png" alt="" loading="lazy"><span>Monstros</span></a></li>
+<li><a href="aventura/chefes.html"><img class="ic m" src="img/missoes_chefe.png" alt="" loading="lazy"><span>Guardiões e chefes</span></a></li>
+<li><a href="aventura/dificuldades.html"><img class="ic m" src="img/missoes_elites.png" alt="" loading="lazy"><span>Dificuldades</span></a></li>
+<li><a href="aventura/elementos.html"><img class="ic m" src="img/itens_conversor_fogo.png" alt="" loading="lazy"><span>Elementos e Quebra de guarda</span></a></li>
+<li><a href="aventura/bestiario.html"><img class="ic m" src="img/luta_novos_luta_bestiario.png" alt="" loading="lazy"><span>Bestiário</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#6fa8ff"><a class="cab" href="equipamentos/equipamentos.html"><img class="ic g" src="img/missoes_forja.png" alt="" loading="lazy"><div><b>Equipamentos</b><small>Peças, graus, baús, Forja de Ardak, materiais e Armazém.</small></div></a><ul>
+<li><a href="equipamentos/equipamentos.html"><img class="ic m" src="img/equipamento_degraus_espada_nv065.png" alt="" loading="lazy"><span>Equipamentos: peças, graus e status</span></a></li>
+<li><a href="equipamentos/baus.html"><img class="ic m" src="img/luta_novos_bau_chefe.png" alt="" loading="lazy"><span>Baús e drops</span></a></li>
+<li><a href="equipamentos/forja.html"><img class="ic m" src="img/missoes_forja.png" alt="" loading="lazy"><span>Forja de Ardak</span></a></li>
+<li><a href="equipamentos/materiais.html"><img class="ic m" src="img/material_garra.png" alt="" loading="lazy"><span>Materiais e encaixes</span></a></li>
+<li><a href="equipamentos/bolsa-e-armazem.html"><img class="ic m" src="img/luta_novos_menu_armazem.png" alt="" loading="lazy"><span>Bolsa, inventário e Armazém</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#5fd08a"><a class="cab" href="pets/pets.html"><img class="ic g" src="img/missoes_pets.png" alt="" loading="lazy"><div><b>Pets</b><small>Ovos, ranks, Essência, Marca e todos os pets.</small></div></a><ul>
+<li><a href="pets/pets.html"><img class="ic m" src="img/missoes_pets.png" alt="" loading="lazy"><span>Pets: como funcionam</span></a></li>
+<li><a href="pets/ovos.html"><img class="ic m" src="img/itens_ovo_mistico.png" alt="" loading="lazy"><span>Ovos e a barra de cada região</span></a></li>
+<li><a href="pets/todos-os-pets.html"><img class="ic m" src="img/pets_cervo_estelar_s.png" alt="" loading="lazy"><span>Todos os pets</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#b48cff"><a class="cab" href="modos/torre-de-aiskar.html"><img class="ic g" src="img/missoes_torre.png" alt="" loading="lazy"><div><b>Modos de jogo</b><small>Torre de Aiskar, Masmorras, Chefe da Semana, Expedição e Ranking.</small></div></a><ul>
+<li><a href="modos/torre-de-aiskar.html"><img class="ic m" src="img/missoes_torre.png" alt="" loading="lazy"><span>Torre de Aiskar</span></a></li>
+<li><a href="modos/masmorras.html"><img class="ic m" src="img/luta_novos_luta_masmorras.png" alt="" loading="lazy"><span>Masmorras: Cofre de Ouro e Salão dos Ecos</span></a></li>
+<li><a href="modos/chefe-da-semana.html"><img class="ic m" src="img/ui_chefe.png" alt="" loading="lazy"><span>Chefe da Semana</span></a></li>
+<li><a href="modos/expedicao.html"><img class="ic m" src="img/missoes_expedicao.png" alt="" loading="lazy"><span>Expedição</span></a></li>
+<li><a href="modos/ranking.html"><img class="ic m" src="img/missoes_facanhas.png" alt="" loading="lazy"><span>Ranking da Torre</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#ffd24a"><a class="cab" href="economia/moedas.html"><img class="ic g" src="img/luta_novos_luta_ouro.png" alt="" loading="lazy"><div><b>Economia</b><small>Moedas, Loja, passes, Missões, conquistas e eventos.</small></div></a><ul>
+<li><a href="economia/moedas.html"><img class="ic m" src="img/luta_novos_luta_eter.png" alt="" loading="lazy"><span>Moedas e recursos</span></a></li>
+<li><a href="economia/loja.html"><img class="ic m" src="img/luta_novos_aba_ts_loja.png" alt="" loading="lazy"><span>Loja, passes e anúncios</span></a></li>
+<li><a href="economia/missoes.html"><img class="ic m" src="img/luta_novos_menu_missoes.png" alt="" loading="lazy"><span>Missões, Contratos e Conquistas</span></a></li>
+<li><a href="economia/conquistas.html"><img class="ic m" src="img/missoes_facanhas.png" alt="" loading="lazy"><span>Conquistas e Façanhas</span></a></li>
+<li><a href="economia/eventos-e-presentes.html"><img class="ic m" src="img/ui_presente.png" alt="" loading="lazy"><span>Evento de 7 dias, presentes e convites</span></a></li>
+<li><a href="economia/itens.html"><img class="ic m" src="img/itens_bau.png" alt="" loading="lazy"><span>Catálogo de itens</span></a></li>
+</ul></section>
+<section class="catc" style="--cor:#8fd3e8"><a class="cab" href="ajuda/configuracoes.html"><img class="ic g" src="img/itens_lampiao.png" alt="" loading="lazy"><div><b>Ajuda</b><small>Configurações, glossário e perguntas frequentes.</small></div></a><ul>
+<li><a href="ajuda/configuracoes.html"><img class="ic m" src="img/luta_novos_menu_ajustes.png" alt="" loading="lazy"><span>Configurações</span></a></li>
+<li><a href="ajuda/perguntas-frequentes.html"><img class="ic m" src="img/itens_lampiao.png" alt="" loading="lazy"><span>Perguntas frequentes</span></a></li>
+<li><a href="ajuda/glossario.html"><img class="ic m" src="img/tomo_do_destino.png" alt="" loading="lazy"><span>Glossário</span></a></li>
+</ul></section>
 </div>
-<script src="busca.js"></script>
+<footer><img src="img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
+</main>
+
+</div>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="busca.js" defer></script>
 </body>
 </html>

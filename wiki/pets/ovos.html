@@ -4,34 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ovos e a barra de cada região · Wiki de Velárdia Saga</title>
-<meta name="description" content="Como conseguir pets: a barra de ovo de cada região e as chances.">
+<meta name="description" content="Como conseguir pets: a barra de ovo de cada região, quantos ovos por dia e as chances.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Ovos e a barra de cada região · Wiki de Velárdia Saga">
+<meta property="og:description" content="Como conseguir pets: a barra de ovo de cada região, quantos ovos por dia e as chances.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#5fd08a">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,41 +46,52 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a" open><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
-<a href="../pets/ovos.html" class="atual">Ovos e a barra de cada região</a>
+<a href="../pets/ovos.html" class="atual" aria-current="page">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Pets</p><div class="tag">Pets</div><h1>Ovos e a barra de cada região</h1><p class="lead">Como conseguir pets: a barra de ovo de cada região e as chances.</p><div class="tip breve"><b>Em breve:</b> Os pets novos chegam com o <b>teste aberto</b>. O que está nesta página é o desenho que o jogo vai ter: o tamanho de cada Marca e o custo de Essência por rank ainda saem da simulação e podem mudar.</div>
-<section id="como"><h2>Como o ovo vem</h2><p>Cada <b>região</b> da Aventura tem a sua <b>barra de ovo</b>, que fica no <a href="../aventura/bestiario.html">Bestiário</a>. <b>Todo monstro que você abate</b> naquela região enche a barra. Quando ela enche, sai <b>1 ovo</b> e a barra recomeça.</p><ul><li><b>5.000 pontos</b> por ovo.</li><li>Cada abate vale <b>1, 2, 3 ou 4</b> pontos em Normal, Difícil, Pesadelo e Inferno.</li><li>Só conta com o <b>jogo aberto</b> e só na <b>Aventura</b> (Torre, Chefe da Semana e Masmorras não contam).</li><li>Ovo <b>nunca é vendido</b> nem acelerado com Éter. Não existe sorteio pago.</li></ul><p>O seu primeiro pet vem de um <b>ovo de boas-vindas</b>, na fase 3.</p></section>
-<section id="regiao"><h2>Ovo da região</h2><p>O ovo é <b>da região</b> onde você o ganhou e só choca pets daquela região. Quanto mais adiante a região, mais raros os pets. Para abrir, é só tocar em <b>Abrir o ovo</b>: o pet aparece na hora, com uma animação.</p><p><b>Tudo é sorte pura</b>, sem garantia: nenhum pet é garantido e o primeiro pet de um ovo pode ser repetido. Pet repetido vira <b>Essência</b> (10).</p></section>
-<section id="chances"><h2>Chances por região</h2><h3>Vila em Cinzas</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_lobo_s.png" alt="Lobo Primevo" loading="lazy"> Lobo Primevo</td><td><span class="pill c-comum">Comum</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gota_de_sombra.png" alt="Gota de Sombra" loading="lazy"> Gota de Sombra</td><td><span class="pill c-comum">Comum</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_lebre_do_mel.png" alt="Lebre do Mel" loading="lazy"> Lebre do Mel</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-luz">Luz</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_raposa_abelha.png" alt="Raposa-Abelha" loading="lazy"> Raposa-Abelha</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_urso_brasa_azul.png" alt="Urso da Brasa Azul" loading="lazy"> Urso da Brasa Azul</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-fogo">Fogo</span></td><td>6%</td></tr></tbody></table></div><h3>Ruínas do Velho Reino</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_dino_cavaleiro.png" alt="Dino Cavaleiro" loading="lazy"> Dino Cavaleiro</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gato_da_lua.png" alt="Gato da Lua" loading="lazy"> Gato da Lua</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-luz">Luz</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_espectro_da_chama.png" alt="Espectro da Chama" loading="lazy"> Espectro da Chama</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-fogo">Fogo</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_mariposa_arqueira.png" alt="Mariposa Arqueira" loading="lazy"> Mariposa Arqueira</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_peixe_dragao_abissal.png" alt="Peixe-Dragão Abissal" loading="lazy"> Peixe-Dragão Abissal</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-agua">Água</span></td><td>6%</td></tr></tbody></table></div><h3>Mata Antiga</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_broto_da_mata.png" alt="Broto da Mata" loading="lazy"> Broto da Mata</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_doninha_das_folhas.png" alt="Doninha das Folhas" loading="lazy"> Doninha das Folhas</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-vento">Vento</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gato_abelha.png" alt="Gato-Abelha" loading="lazy"> Gato-Abelha</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-luz">Luz</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_cabrito_mariposa.png" alt="Cabrito Mariposa" loading="lazy"> Cabrito Mariposa</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-neutro">Neutro</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_raposa_nove_caudas.png" alt="Raposa das Nove Caudas" loading="lazy"> Raposa das Nove Caudas</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-fogo">Fogo</span></td><td>6%</td></tr></tbody></table></div><h3>Pico dos Dragões</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_raposa_espectral.png" alt="Raposa Espectral" loading="lazy"> Raposa Espectral</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_ave_da_geada.png" alt="Ave da Geada" loading="lazy"> Ave da Geada</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-agua">Água</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_panda_do_vendaval.png" alt="Panda do Vendaval" loading="lazy"> Panda do Vendaval</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_dragaozinho_safira.png" alt="Dragãozinho de Safira" loading="lazy"> Dragãozinho de Safira</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-agua">Água</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_dante_galactico.png" alt="Dante Galáctico" loading="lazy"> Dante Galáctico</td><td><span class="pill c-imortal">Imortal</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>6%</td></tr></tbody></table></div><div class="tip mudar"><b>Pode mudar:</b> As chances e a lista de pets de cada região podem mudar até o teste aberto.</div></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/itens_ovo_mistico.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Pets</p><h1>Ovos e a barra de cada região</h1><p class="lead">Como conseguir pets: a barra de ovo de cada região, quantos ovos por dia e as chances.</p></div></div><div class="tip mudar"><b>Pode mudar:</b> Nomes, chances no ovo, tamanho das Marcas e custos de rank são os do jogo hoje e podem mudar durante o teste.</div>
+<nav class="ind" aria-label="Nesta página"><a href="#como">Como o ovo vem</a><a href="#por-dia">Quantos ovos por dia</a><a href="#regiao">Ovo da região</a><a href="#chances">Chances por região</a></nav>
+<section id="como"><h2>Como o ovo vem</h2><p>Cada <b>região</b> da Aventura tem a sua <b>barra de ovo</b>, que fica no <a href="../aventura/bestiario.html">Bestiário</a>. <b>Todo monstro que você abate</b> naquela região enche a barra. Quando ela enche, sai <b>1 ovo</b> e a barra recomeça.</p><ul><li>Cada abate vale <b>1 / 2 / 3 / 4</b> pontos em Normal, Difícil, Pesadelo e Inferno.</li><li>Só conta com o <b>jogo aberto</b> e só na <b>Aventura</b> (o ganho offline, a Torre, o Chefe da Semana e as Masmorras não contam).</li><li>Ovo <b>nunca é vendido</b> nem acelerado com Éter. Não existe sorteio pago.</li></ul><p>O seu primeiro pet vem de um <b>ovo de boas-vindas</b>, na fase 3.</p></section>
+<section id="por-dia"><h2>Quantos ovos por dia</h2><p>A barra fica mais longa a cada ovo do mesmo dia (somando as 4 regiões; zera à meia-noite de Brasília). O Bestiário mostra <i>Hoje: N ovos</i> e quanto custa o próximo:</p><div class="scroll"><table class=""><thead><tr><th>Ovo do dia</th><th>Pontos para encher</th></tr></thead><tbody><tr><td>1º</td><td>5.000</td></tr><tr><td>2º</td><td>5.000</td></tr><tr><td>3º</td><td>7.500</td></tr><tr><td>4º</td><td>7.500</td></tr><tr><td>5º em diante</td><td>10.000</td></tr></tbody></table></div><ul><li>Em cada região o abate vale <b>inteiro só na dificuldade mais alta</b> que você já abriu <b>nela</b> (chegou à primeira fase da região). Uma dificuldade abaixo vale 50%, duas 25% e três 10%. O Bestiário avisa.</li><li>A barra enche no máximo <b>40 pontos por minuto</b>, somando as regiões.</li></ul></section>
+<section id="regiao"><h2>Ovo da região</h2><p>O ovo é <b>da região</b> onde você o ganhou e só choca pets daquela região. Quanto mais adiante a região, mais raros os pets. Para abrir, é só tocar em <b>Abrir o ovo</b>: o pet aparece na hora, com uma animação.</p><p>Cada ovo choca um dos <b>5 pets da região</b>, pela chance de cada um, sem garantia: o pet pode sair repetido. Pet repetido vira <b>Essência</b> (10 a 100, pela raridade). O ovo é um prêmio de jogar, nunca uma compra.</p></section>
+<section id="chances"><h2>Chances por região</h2><h3>Vila em Cinzas</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_lobo_s.png" alt="Lobo Primevo" loading="lazy"> Lobo Primevo</td><td><span class="pill c-comum">Comum</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gota_de_sombra.png" alt="Gota de Sombra" loading="lazy"> Gota de Sombra</td><td><span class="pill c-comum">Comum</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_lebre_do_mel.png" alt="Lebre do Mel" loading="lazy"> Lebre do Mel</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-luz">Luz</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_raposa_abelha.png" alt="Raposa-Abelha" loading="lazy"> Raposa-Abelha</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_urso_brasa_azul.png" alt="Urso da Brasa Azul" loading="lazy"> Urso da Brasa Azul</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-fogo">Fogo</span></td><td>6%</td></tr></tbody></table></div><h3>Ruínas do Velho Reino</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_dino_cavaleiro.png" alt="Dino Cavaleiro" loading="lazy"> Dino Cavaleiro</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gato_da_lua.png" alt="Gato da Lua" loading="lazy"> Gato da Lua</td><td><span class="pill c-incomum">Incomum</span></td><td><span class="pill e-luz">Luz</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_espectro_da_chama.png" alt="Espectro da Chama" loading="lazy"> Espectro da Chama</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-fogo">Fogo</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_mariposa_arqueira.png" alt="Mariposa Arqueira" loading="lazy"> Mariposa Arqueira</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_peixe_dragao_abissal.png" alt="Peixe-Dragão Abissal" loading="lazy"> Peixe-Dragão Abissal</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-agua">Água</span></td><td>6%</td></tr></tbody></table></div><h3>Mata Antiga</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_broto_da_mata.png" alt="Broto da Mata" loading="lazy"> Broto da Mata</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-terra">Terra</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_doninha_das_folhas.png" alt="Doninha das Folhas" loading="lazy"> Doninha das Folhas</td><td><span class="pill c-raro">Raro</span></td><td><span class="pill e-vento">Vento</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_gato_abelha.png" alt="Gato-Abelha" loading="lazy"> Gato-Abelha</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-luz">Luz</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_cabrito_mariposa.png" alt="Cabrito Mariposa" loading="lazy"> Cabrito Mariposa</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-neutro">Neutro</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_raposa_nove_caudas.png" alt="Raposa das Nove Caudas" loading="lazy"> Raposa das Nove Caudas</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-fogo">Fogo</span></td><td>6%</td></tr></tbody></table></div><h3>Pico dos Dragões</h3><div class="scroll"><table class=""><thead><tr><th>Pet</th><th>Raridade</th><th>Elemento</th><th>Chance no ovo</th></tr></thead><tbody><tr><td><img class="ic" src="../img/pets_raposa_espectral.png" alt="Raposa Espectral" loading="lazy"> Raposa Espectral</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_ave_da_geada.png" alt="Ave da Geada" loading="lazy"> Ave da Geada</td><td><span class="pill c-epico">Épico</span></td><td><span class="pill e-agua">Água</span></td><td>30%</td></tr><tr><td><img class="ic" src="../img/pets_panda_do_vendaval.png" alt="Panda do Vendaval" loading="lazy"> Panda do Vendaval</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-vento">Vento</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_dragaozinho_safira.png" alt="Dragãozinho de Safira" loading="lazy"> Dragãozinho de Safira</td><td><span class="pill c-lendario">Lendário</span></td><td><span class="pill e-agua">Água</span></td><td>17%</td></tr><tr><td><img class="ic" src="../img/pets_dante_galactico.png" alt="Dante Galáctico" loading="lazy"> Dante Galáctico</td><td><span class="pill c-imortal">Imortal</span></td><td><span class="pill e-escuridao">Escuridão</span></td><td>6%</td></tr></tbody></table></div><div class="tip mudar"><b>Pode mudar:</b> As chances e a lista de pets de cada região podem mudar durante o teste.</div></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../pets/pets.html"><small>← Anterior</small><b>Pets: como funcionam</b></a><a class="prox" href="../pets/todos-os-pets.html"><small>Próxima →</small><b>Todos os pets</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#como">Como o ovo vem</a><a href="#por-dia">Quantos ovos por dia</a><a href="#regiao">Ovo da região</a><a href="#chances">Chances por região</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

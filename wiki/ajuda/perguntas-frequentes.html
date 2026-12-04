@@ -5,33 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Perguntas frequentes · Wiki de Velárdia Saga</title>
 <meta name="description" content="Respostas curtas para as dúvidas mais comuns.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Perguntas frequentes · Wiki de Velárdia Saga">
+<meta property="og:description" content="Respostas curtas para as dúvidas mais comuns.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#8fd3e8">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,48 +46,57 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
+</details>
+<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
 <a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8" open><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
-<a href="../ajuda/perguntas-frequentes.html" class="atual">Perguntas frequentes</a>
+<a href="../ajuda/perguntas-frequentes.html" class="atual" aria-current="page">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Ajuda</p><div class="tag">Ajuda</div><h1>Perguntas frequentes</h1><p class="lead">Respostas curtas para as dúvidas mais comuns.</p><nav class="ind"><a href="#o-jogo-equipa-as-pecas-sozinho">O jogo equipa as peças sozinho?</a><a href="#como-o-poder-e-calculado">Como o Poder é calculado?</a><a href="#por-que-o-chefe-nao-cai">Por que o chefe não cai?</a><a href="#para-que-serve-o-eter">Para que serve o Éter?</a><a href="#posso-conseguir-tudo-de-graca">Posso conseguir tudo de graça?</a><a href="#o-jogo-tem-sorteio-pago">O jogo tem sorteio pago?</a><a href="#o-heroi-luta-com-o-jogo-fechado">O herói luta com o jogo fechado?</a><a href="#perdi-meu-progresso-e-agora">Perdi meu progresso, e agora?</a><a href="#o-que-e-poder-recomendado">O que é Poder recomendado?</a><a href="#posso-trocar-de-classe">Posso trocar de classe?</a></nav>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/itens_lampiao.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Ajuda</p><h1>Perguntas frequentes</h1><p class="lead">Respostas curtas para as dúvidas mais comuns.</p></div></div><nav class="ind" aria-label="Nesta página"><a href="#o-jogo-equipa-as-pecas-sozinho">O jogo equipa as peças sozinho?</a><a href="#como-o-poder-e-calculado">Como o Poder é calculado?</a><a href="#por-que-o-chefe-nao-cai">Por que o chefe não cai?</a><a href="#para-que-serve-o-eter">Para que serve o Éter?</a><a href="#posso-conseguir-tudo-de-graca">Posso conseguir tudo de graça?</a><a href="#o-jogo-tem-sorteio-pago">O jogo tem sorteio pago?</a><a href="#o-heroi-luta-com-o-jogo-fechado">O herói luta com o jogo fechado?</a><a href="#perdi-meu-progresso-e-agora">Perdi meu progresso, e agora?</a><a href="#o-que-e-poder-recomendado">O que é Poder recomendado?</a><a href="#posso-trocar-de-classe">Posso trocar de classe?</a></nav>
 <section id="o-jogo-equipa-as-pecas-sozinho"><h2>O jogo equipa as peças sozinho?</h2><p>Não. Você sempre escolhe. Veja <a href="../equipamentos/equipamentos.html">Equipamentos</a>.</p></section>
 <section id="como-o-poder-e-calculado"><h2>Como o Poder é calculado?</h2><p>Ele resume ataque, vida, defesa e habilidades do herói num número só. Veja <a href="../heroi/poder.html">Poder</a>.</p></section>
-<section id="por-que-o-chefe-nao-cai"><h2>Por que o chefe não cai?</h2><p>Compare o seu Poder com o recomendado e confira o elemento do chefe. Usar o elemento que o vence dobra o dano (<a href="../aventura/elementos.html">Elementos</a>). Se não resolver, melhore peças, habilidades e pontos.</p></section>
+<section id="por-que-o-chefe-nao-cai"><h2>Por que o chefe não cai?</h2><p>Compare o seu Poder com o recomendado e confira o elemento do chefe. Usar o elemento que o vence dobra o dano (<a href="../aventura/elementos.html">Elementos</a>). Se não resolver, melhore peças, refino e encaixes, suba a Ascensão, desperte habilidades ou suba o rank do pet.</p></section>
 <section id="para-que-serve-o-eter"><h2>Para que serve o Éter?</h2><p>É a moeda da loja. Compra tempo e conveniência, nunca poder exclusivo. Veja <a href="../economia/moedas.html">Moedas</a> e <a href="../economia/loja.html">Loja</a>.</p></section>
 <section id="posso-conseguir-tudo-de-graca"><h2>Posso conseguir tudo de graça?</h2><p>Sim. Tudo que dá força também se consegue jogando. Algumas conveniências (como o Desafio automático) são só pagas.</p></section>
 <section id="o-jogo-tem-sorteio-pago"><h2>O jogo tem sorteio pago?</h2><p>Não. Todo item tem preço fixo e conteúdo conhecido. Os ovos de pet vêm só de jogar e nunca são vendidos.</p></section>
 <section id="o-heroi-luta-com-o-jogo-fechado"><h2>O herói luta com o jogo fechado?</h2><p>Ele ganha Ouro e XP no ganho offline, com limite de horas. Os ovos de pet só contam com o jogo <b>aberto</b>.</p></section>
 <section id="perdi-meu-progresso-e-agora"><h2>Perdi meu progresso, e agora?</h2><p>Se você conectou ao Google, ele volta pela nuvem. Compras únicas voltam pela sua conta Google.</p></section>
 <section id="o-que-e-poder-recomendado"><h2>O que é Poder recomendado?</h2><p>É o Poder que o jogo considera suficiente para um chefe. Veja <a href="../heroi/poder.html">Poder</a>.</p></section>
-<section id="posso-trocar-de-classe"><h2>Posso trocar de classe?</h2><p>Hoje existe o Espadachim, e há um item de Troca de Classe para o futuro. Veja <a href="../heroi/classes.html">Classes</a>.</p></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<section id="posso-trocar-de-classe"><h2>Posso trocar de classe?</h2><p>Hoje existe o Gladiador. Quando houver mais classes, a troca é na aba <b>Classe</b> do Personagem, com um toque, e cada classe guarda o seu nível. Veja <a href="../heroi/classes.html">Classes</a>.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../ajuda/configuracoes.html"><small>← Anterior</small><b>Configurações</b></a><a class="prox" href="../ajuda/glossario.html"><small>Próxima →</small><b>Glossário</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#o-jogo-equipa-as-pecas-sozinho">O jogo equipa as peças sozinho?</a><a href="#como-o-poder-e-calculado">Como o Poder é calculado?</a><a href="#por-que-o-chefe-nao-cai">Por que o chefe não cai?</a><a href="#para-que-serve-o-eter">Para que serve o Éter?</a><a href="#posso-conseguir-tudo-de-graca">Posso conseguir tudo de graça?</a><a href="#o-jogo-tem-sorteio-pago">O jogo tem sorteio pago?</a><a href="#o-heroi-luta-com-o-jogo-fechado">O herói luta com o jogo fechado?</a><a href="#perdi-meu-progresso-e-agora">Perdi meu progresso, e agora?</a><a href="#o-que-e-poder-recomendado">O que é Poder recomendado?</a><a href="#posso-trocar-de-classe">Posso trocar de classe?</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>

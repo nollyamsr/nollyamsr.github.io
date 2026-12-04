@@ -5,33 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Torre de Aiskar · Wiki de Velárdia Saga</title>
 <meta name="description" content="Subir andar por andar, guardiões, Bênçãos, regras especiais e prêmios.">
+<meta name="theme-color" content="#110f18">
+<meta property="og:title" content="Torre de Aiskar · Wiki de Velárdia Saga">
+<meta property="og:description" content="Subir andar por andar, guardiões, Bênçãos, regras especiais e prêmios.">
+<meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
+<link rel="icon" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/icone_192.png">
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body>
+<body class="pag" style="--cor:#b48cff">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
-<button class="menu" id="menu" type="button" aria-label="Menu">☰ Menu</button>
-<a class="nome" href="../index.html">Wiki <span>· Velárdia Saga</span></a>
-<div class="busca"><input id="q" type="search" placeholder="Buscar na Wiki (tecle /)" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" id="res"></div></div>
+<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia Saga" width="120" height="46"><span>Wiki</span></a>
+<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
 </header>
+<div class="veu" id="veu"></div>
 <div class="lay">
-<nav class="side" id="side">
-<a href="../index.html">Início</a>
-<h4>Começar</h4>
+<nav class="side" id="side" aria-label="Páginas da Wiki">
+<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
+<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>2</i></summary>
 <a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia Saga</a>
 <a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<h4>Herói</h4>
+</details>
+<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
 <a href="../heroi/atributos.html">Atributos e status</a>
 <a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e pontos</a>
+<a href="../heroi/niveis.html">Níveis e XP</a>
 <a href="../heroi/ascensao.html">Ascensão</a>
 <a href="../heroi/reliquias.html">Relíquias</a>
-<a href="../heroi/classes.html">Classes, armas e caminhos</a>
-<a href="../heroi/habilidades.html">Habilidades (lista completa)</a>
-<a href="../heroi/habilidades-comuns.html">Habilidades: Comuns</a>
-<a href="../heroi/habilidades-baluarte.html">Habilidades: Baluarte</a>
-<a href="../heroi/habilidades-duelista.html">Habilidades: Duelista</a>
-<a href="../heroi/habilidades-colosso.html">Habilidades: Colosso</a>
-<h4>Aventura</h4>
+<a href="../heroi/classes.html">Classes e armas</a>
+<a href="../heroi/habilidades.html">Habilidades do Gladiador</a>
+</details>
+<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>8</i></summary>
 <a href="../aventura/aventura.html">Como funciona a Aventura</a>
 <a href="../aventura/regioes.html">As 4 regiões do Ato 1</a>
 <a href="../aventura/fases.html">Tabela das 100 fases</a>
@@ -40,46 +46,55 @@
 <a href="../aventura/dificuldades.html">Dificuldades</a>
 <a href="../aventura/elementos.html">Elementos e Quebra de guarda</a>
 <a href="../aventura/bestiario.html">Bestiário</a>
-<h4>Equipamentos</h4>
+</details>
+<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
 <a href="../equipamentos/equipamentos.html">Equipamentos: peças, graus e status</a>
 <a href="../equipamentos/baus.html">Baús e drops</a>
 <a href="../equipamentos/forja.html">Forja de Ardak</a>
 <a href="../equipamentos/materiais.html">Materiais e encaixes</a>
 <a href="../equipamentos/bolsa-e-armazem.html">Bolsa, inventário e Armazém</a>
-<h4>Pets</h4>
+</details>
+<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>3</i></summary>
 <a href="../pets/pets.html">Pets: como funcionam</a>
 <a href="../pets/ovos.html">Ovos e a barra de cada região</a>
 <a href="../pets/todos-os-pets.html">Todos os pets</a>
-<h4>Modos de jogo</h4>
-<a href="../modos/torre-de-aiskar.html" class="atual">Torre de Aiskar</a>
+</details>
+<details class="grp" style="--cor:#b48cff" open><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
+<a href="../modos/torre-de-aiskar.html" class="atual" aria-current="page">Torre de Aiskar</a>
 <a href="../modos/masmorras.html">Masmorras: Cofre de Ouro e Salão dos Ecos</a>
 <a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
 <a href="../modos/expedicao.html">Expedição</a>
 <a href="../modos/ranking.html">Ranking da Torre</a>
-<h4>Economia</h4>
+</details>
+<details class="grp" style="--cor:#ffd24a"><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>6</i></summary>
 <a href="../economia/moedas.html">Moedas e recursos</a>
 <a href="../economia/loja.html">Loja, passes e anúncios</a>
 <a href="../economia/missoes.html">Missões, Contratos e Conquistas</a>
+<a href="../economia/conquistas.html">Conquistas e Façanhas</a>
 <a href="../economia/eventos-e-presentes.html">Evento de 7 dias, presentes e convites</a>
 <a href="../economia/itens.html">Catálogo de itens</a>
-<h4>Ajuda</h4>
+</details>
+<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
 <a href="../ajuda/configuracoes.html">Configurações</a>
 <a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
 <a href="../ajuda/glossario.html">Glossário</a>
+</details>
 </nav>
-<main>
-<p class="mig"><a href="../index.html">Início</a> › Modos de jogo</p><div class="tag">Modos de jogo</div><h1>Torre de Aiskar</h1><p class="lead">Subir andar por andar, guardiões, Bênçãos, regras especiais e prêmios.</p><div class="tip mudar"><b>Pode mudar:</b> Os números desta página são os do jogo hoje e podem mudar durante o teste.</div>
-<nav class="ind"><a href="#o-que-e">O que é</a><a href="#subida">Como a subida funciona</a><a href="#bencao">Bênção da subida</a><a href="#guardioes">Guardiões a cada 10 andares</a><a href="#regras">Andares com regra</a><a href="#premios">Prêmios</a><a href="#forca">Força dos monstros por andar</a></nav>
+<main id="conteudo">
+<div class="phead"><span class="pic"><img class="ic g" src="../img/missoes_torre.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Modos de jogo</p><h1>Torre de Aiskar</h1><p class="lead">Subir andar por andar, guardiões, Bênçãos, regras especiais e prêmios.</p></div></div><div class="tip mudar"><b>Pode mudar:</b> Os números desta página são os do jogo hoje e podem mudar durante o teste.</div>
+<nav class="ind" aria-label="Nesta página"><a href="#o-que-e">O que é</a><a href="#subida">Como a subida funciona</a><a href="#bencao">Bênção da subida</a><a href="#guardioes">Guardiões a cada 10 andares</a><a href="#regras">Andares com regra</a><a href="#premios">Prêmios</a><a href="#forca">Força dos monstros por andar</a></nav>
 <section id="o-que-e"><h2>O que é</h2><p>A Torre de Aiskar é um modo <b>separado da Aventura</b>, sem história: você sobe andar por andar contra <b>um só monstro</b> por andar, com tempo. Ela abre quando você vence o chefe da <b>fase 20</b>.</p><p>A Torre é um jeito de testar a sua build: a força dos monstros dela vai crescendo sem parar, mesmo depois do Vórax (fase 100).</p></section>
-<section id="subida"><h2>Como a subida funciona</h2><ul><li>Cada <b>subida</b> começa do último <b>andar múltiplo de 10</b> que você já venceu (o checkpoint) e vai subindo até o herói cair ou o tempo do andar acabar.</li><li>Cada andar tem tempo: <b>25 s</b> para andar comum e <b>30 s</b> para guardião.</li><li>Você tem <b>3 subidas por dia</b> (renovam à meia-noite de Brasília). Uma subida que bate o seu <b>recorde</b> <b>não gasta</b> a tentativa.</li><li>Se você fechar a janela da Torre, a subida continua <b>por cálculo</b> (sem luta desenhada, para poupar a bateria). Ela só paga os prêmios da Torre, nunca Ouro nem XP.</li><li>Abates da Torre <b>não contam</b> para o Bestiário nem para o ovo de pet.</li></ul></section>
+<section id="subida"><h2>Como a subida funciona</h2><ul><li>Cada <b>subida</b> começa do último <b>andar múltiplo de 10</b> que você já venceu (o checkpoint) e vai subindo até o herói cair ou o tempo do andar acabar.</li><li>Cada andar tem tempo: <b>25 s</b> para andar comum e <b>30 s</b> para guardião.</li><li>Cada subida gasta 1 <b>Chave de Aiskar</b>. Você ganha <b>3 por dia</b> de graça (à meia-noite de Brasília), que acumulam até 4 dias. Uma subida que bate o seu <b>recorde</b> devolve a chave.</li><li>Se você fechar a janela da Torre, a subida continua <b>por cálculo</b> (sem luta desenhada, para poupar a bateria). Ela só paga os prêmios da Torre, nunca Ouro nem XP.</li><li>Abates da Torre <b>não contam</b> para o Bestiário nem para o ovo de pet.</li></ul></section>
 <section id="bencao"><h2>Bênção da subida</h2><p>Antes de cada subida você escolhe <b>1 de 3 Bênçãos</b>. Ela vale só naquela subida e é <b>grátis</b>:</p><ul><li><b>Ímpeto:</b> +10% de dano do herói.</li><li><b>Couraça:</b> +15% de vida do herói.</li><li><b>Tempo:</b> +2 s no tempo de cada andar.</li></ul></section>
 <section id="guardioes"><h2>Guardiões a cada 10 andares</h2><p>Todo andar múltiplo de 10 tem um <b>guardião</b>. Ele vem com um <b>traço</b> que cobra a sua build: <b>Blindado</b> (muita vida, cobra dano), <b>Feroz</b> (bate forte, cobra vida), <b>Veloz</b> (bate rápido, cobra defesa) e <b>Gigante</b> (cobra os dois). A cada 5 guardiões, ele ganha mais um traço.</p><p>Os guardiões são: Sinvor, o Lobo Oco, Thaloth, a Tecelã Velha, Vorser, o Cavaleiro Sem Luz, Salamandra Gigante, Aisoth, a Anciã do Pico.</p></section>
-<section id="regras"><h2>Andares com regra</h2><p>Todo andar terminado em <b>5</b> (5, 15, 25...) muda a luta. A regra é sempre fixa e fica à vista no mapa:</p><ul><li><b>Horda:</b> no lugar de 1 monstro, vêm <b>5</b> (a vida somada é a mesma). Bom para dano em área.</li><li><b>Relógio:</b> o tempo cai para <b>15 s</b>, mas o monstro tem menos vida (70%).</li><li><b>Tesouro:</b> paga Medalhas de Masmorra na primeira vez em que você chega nele (quando houver Medalha na Torre).</li></ul></section>
-<section id="premios"><h2>Prêmios</h2><ul><li>Só paga ao <b>passar do recorde</b>: <b>0 Éter</b> por andar novo e <b>20 Éter</b> a cada marco (múltiplo de 10).</li><li>Guardião novo derrotado dá <b>Essência de pet</b> (7; 14 a partir do andar 100).</li><li>Subir também completa a <b>Subida do dia</b> das Missões.</li><li>A Torre também libera novos níveis da <a href="../heroi/ascensao.html">Ascensão</a> e é o que o <a href="ranking.html">Ranking</a> mede.</li></ul></section>
-<section id="forca"><h2>Força dos monstros por andar</h2><p>A força do andar depende só do número dele: ele tem os números de uma fase da Aventura (andar + 10). Passando da fase 100, a vida e o ataque continuam crescendo a cada andar.</p><div class="scroll"><table class=""><thead><tr><th>Andar</th><th>Força do monstro</th></tr></thead><tbody><tr><td>1</td><td>fase 11</td></tr><tr><td>10</td><td>fase 20</td></tr><tr><td>30</td><td>fase 40</td></tr><tr><td>60</td><td>fase 70</td></tr><tr><td>90</td><td>fase 100</td></tr><tr><td>100</td><td>mais forte que a fase 100 (vida x1,28 e ataque x1,22 por fase a mais)</td></tr><tr><td>150</td><td>mais forte que a fase 100 (vida x4,4 e ataque x3,28 por fase a mais)</td></tr><tr><td>200</td><td>mais forte que a fase 100 (vida x15,12 e ataque x8,83 por fase a mais)</td></tr></tbody></table></div></section>
-<footer>Wiki de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo. Os números saem do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></footer>
+<section id="regras"><h2>Andares com regra</h2><p>Todo andar terminado em <b>5</b> (5, 15, 25...) muda a luta, alternando entre duas regras que ficam à vista no mapa:</p><ul><li><b>Horda:</b> no lugar de 1 monstro, vêm <b>5</b> (a vida somada é a mesma). Bom para dano em área.</li><li><b>Relógio:</b> o tempo cai para <b>15 s</b>, mas o monstro tem menos vida (70%).</li></ul></section>
+<section id="premios"><h2>Prêmios</h2><ul><li>O prêmio principal: cada andar novo do recorde abre <b>11 níveis</b> da <a href="../heroi/ascensao.html">Ascensão</a>.</li><li>Só paga ao <b>passar do recorde</b>. Andar comum não paga Éter; <b>20 Éter</b> por guardião novo (andar múltiplo de 10), mais <b>Essência de pet</b> (7; 14 a partir do andar 100).</li><li>Subir também completa a <b>Subida do dia</b> das Missões.</li><li>A Torre não dá Ouro, XP, peças, Relíquia nem conta para o Bestiário. Ela é o que o <a href="ranking.html">Ranking</a> mede.</li></ul></section>
+<section id="forca"><h2>Força dos monstros por andar</h2><p>A força do andar depende só do número dele: ele tem os números de uma fase da Aventura (andar + 10). Passando da fase 100, a vida cresce 2,5% e o ataque 2% a cada andar.</p><div class="scroll"><table class=""><thead><tr><th>Andar</th><th>Força do monstro</th></tr></thead><tbody><tr><td>1</td><td>fase 11</td></tr><tr><td>10</td><td>fase 20</td></tr><tr><td>30</td><td>fase 40</td></tr><tr><td>60</td><td>fase 70</td></tr><tr><td>90</td><td>fase 100</td></tr><tr><td>100</td><td>fase 100, com vida x1,28 e ataque x1,22</td></tr><tr><td>150</td><td>fase 100, com vida x4,4 e ataque x3,28</td></tr><tr><td>200</td><td>fase 100, com vida x15,12 e ataque x8,83</td></tr></tbody></table></div></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../pets/todos-os-pets.html"><small>← Anterior</small><b>Todos os pets</b></a><a class="prox" href="../modos/masmorras.html"><small>Próxima →</small><b>Masmorras: Cofre de Ouro e Salão dos Ecos</b></a></nav>
+<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia Saga · Stormleaf · versão 0.2.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
 </main>
+<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#o-que-e">O que é</a><a href="#subida">Como a subida funciona</a><a href="#bencao">Bênção da subida</a><a href="#guardioes">Guardiões a cada 10 andares</a><a href="#regras">Andares com regra</a><a href="#premios">Prêmios</a><a href="#forca">Força dos monstros por andar</a></aside>
 </div>
-<script src="../busca.js"></script>
+<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
+<script src="../busca.js" defer></script>
 </body>
 </html>
