@@ -21,6 +21,7 @@ h1{margin:0;color:var(--ouro);font-size:30px;line-height:1.2}
 p{margin:0;color:var(--texto2)}
 a.botao{display:block;text-decoration:none;border-radius:14px;padding:16px;font-weight:800;font-size:18px;background:linear-gradient(var(--ouro),var(--laranja));color:var(--letra-botao)}
 .pequeno{font-size:13px}
+.presente{color:var(--texto);font-size:15px}
 </style>
 </head>
 <body>
@@ -31,15 +32,16 @@ a.botao{display:block;text-decoration:none;border-radius:14px;padding:16px;font-
   <h1>Velárdia Saga</h1>
   <p data-t="sub"></p>
   <p class="destaque" data-t="destaque"></p>
+  <p class="presente" data-t="presente"></p>
   <a class="botao" id="play" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.stormleaf.velardia" data-t="botao"></a>
   <p class="pequeno" data-t="rodape"></p>
 </main>
 <script>
 (function () {
   var T = {
-    pt: {sub: "Idle RPG de fantasia em pixel art para Android. Suba a torre até o Dragão. Grátis.", destaque: "Procure VELARDIA na Play Store", botao: "Abrir na Play Store", rodape: "Velárdia Saga · Stormleaf"},
-    en: {sub: "Fantasy idle RPG in pixel art for Android. Climb the tower up to the Dragon. Free.", destaque: "Search VELARDIA on the Play Store", botao: "Open on Play Store", rodape: "Velárdia Saga · Stormleaf"},
-    es: {sub: "Idle RPG de fantasía en pixel art para Android. Sube la torre hasta el Dragón. Gratis.", destaque: "Busca VELARDIA en Play Store", botao: "Abrir en Play Store", rodape: "Velárdia Saga · Stormleaf"}
+    pt: {sub: "Idle RPG de fantasia em pixel art para Android. Suba a torre até o Dragão. Grátis.", destaque: "Procure VELARDIA na Play Store", botao: "Abrir na Play Store", presente: "Quem entrar no teste aberto até 31/12 ganha o título BETA TESTER, 300 Éter e 3 dias da Bênção da Aurora.", rodape: "Velárdia Saga · Stormleaf"},
+    en: {sub: "Fantasy idle RPG in pixel art for Android. Climb the tower up to the Dragon. Free.", destaque: "Search VELARDIA on the Play Store", botao: "Open on Play Store", presente: "If you join the open test by 12/31, you get the BETA TESTER title, 300 Aether and 3 days of the Aurora Blessing.", rodape: "Velárdia Saga · Stormleaf"},
+    es: {sub: "Idle RPG de fantasía en pixel art para Android. Sube la torre hasta el Dragón. Gratis.", destaque: "Busca VELARDIA en Play Store", botao: "Abrir en Play Store", presente: "Si entras a la prueba abierta hasta el 31/12, ganas el título BETA TESTER, 300 Éter y 3 días de la Bendición de la Aurora.", rodape: "Velárdia Saga · Stormleaf"}
   };
   var salvo = ""; try { salvo = localStorage.getItem("idioma") || ""; } catch (e) {}
   var idioma = salvo || (navigator.language || "pt").slice(0, 2).toLowerCase();
