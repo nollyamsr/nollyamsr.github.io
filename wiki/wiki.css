@@ -124,7 +124,7 @@ td .ic.s,td .ic{margin:0}
 .pill{display:inline-block;padding:1px 9px;border-radius:99px;font-size:12px;font-weight:700;color:#fff;white-space:nowrap;line-height:20px;text-shadow:0 1px 0 #0004}
 .c-comum{background:var(--comum);color:#2a2633;text-shadow:none}.c-incomum{background:var(--incomum)}.c-raro{background:var(--raro)}.c-epico{background:var(--epico)}.c-lendario{background:var(--lendario)}.c-imortal{background:var(--imortal)}
 .c-mistico{background:linear-gradient(110deg,#f7f5ff,#a6f0e0 30%,#b9a8ff 55%,#ffb3e2 78%,#fff3b0);color:#2a2633;text-shadow:none;box-shadow:0 0 10px #c9b8ff55}
-.e-fogo{background:#d9541e}.e-agua{background:#2f7fd0}.e-terra{background:#8a6a3a}.e-vento{background:#3a9a78}.e-luz{background:#d8b83a;color:#222;text-shadow:none}.e-escuridao{background:#5b3f86}.e-neutro{background:#6d6880}
+.e-fogo{background:#d9541e}.e-gelo{background:#2f7fd0}.e-raio{background:#5a4ad8}.e-caos{background:#8a5fd0}.e-neutro{background:#6d6880}
 .steps{counter-reset:s;list-style:none;padding:0;margin:12px 0}
 .steps li{counter-increment:s;position:relative;padding:4px 0 12px 44px}
 .steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--cor);color:#14121c;font:700 14px var(--h);display:grid;place-items:center}
