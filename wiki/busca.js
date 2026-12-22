@@ -1,4 +1,4 @@
-/* Wiki de Velárdia Saga: busca, menu e navegação. Roda no aparelho, sem enviar nada a ninguém. */
+/* Wiki de Velárdia: busca, menu e navegação. Roda no aparelho, sem enviar nada a ninguém. */
 (function(){
 var raiz=document.documentElement.getAttribute('data-raiz')||'';
 var indice=null,carregando=false,espera=[];
