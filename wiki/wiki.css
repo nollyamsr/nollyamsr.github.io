@@ -1,4 +1,4 @@
-/* Wiki de Velárdia Saga: tema escuro do jogo (brasa e ouro). Sem fontes externas, sem rastreadores. */
+/* Wiki de Velárdia: tema escuro do jogo (brasa e ouro). Sem fontes externas, sem rastreadores. */
 :root{--bg:#110f18;--bg2:#16131f;--card:#1c1928;--card2:#231f33;--fg:#f4efe4;--mut:#b4adc6;--fraco:#8a83a0;--line:#2e2943;--line2:#3d3658;
 --acc:#f2c14e;--brasa:#ff8a3d;--accsoft:#2a2433;--link:#8fd3ff;--ic:#25213a;--cor:#f2c14e;
 --comum:#eeeae2;--incomum:#2fa84a;--raro:#3b7de8;--epico:#a35ae0;--lendario:#f08a1c;--imortal:#e23b3b;
@@ -222,3 +222,34 @@ section:has(>.card.pet)>:not(.card.pet){grid-column:1/-1}
 .card.pet:has(.c-epico){--rar:var(--epico)}.card.pet:has(.c-lendario){--rar:var(--lendario)}.card.pet:has(.c-imortal){--rar:var(--imortal)}
 .card.pet:has(.c-mistico){--rar:#c9b8ff;border-image:linear-gradient(90deg,#a6f0e0,#b9a8ff,#ffb3e2,#fff3b0) 1}
 .card.pet:has(.c-mistico) .ic{background:linear-gradient(135deg,#a6f0e066,#b9a8ff66,#ffb3e266,#fff3b066),#1a1726}
+
+/* ---------- fichas curtas, abas de dificuldade, monstros e cenários (0.5) ---------- */
+.ficha{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ficha>div{flex:1 1 110px;background:rgba(255,255,255,.05);border-radius:10px;padding:9px 12px}
+.ficha dt{font-size:12.5px;opacity:.72}
+.ficha dd{margin:2px 0 0;font-weight:700;font-variant-numeric:tabular-nums}
+.nums td,.nums th{font-variant-numeric:tabular-nums}
+.nums td:not(:first-child),.nums th:not(:first-child){text-align:right;white-space:nowrap}
+.verde{color:#6fdc8c}.amarelo{color:#ffd35a}.vermelho{color:#ff7a6b}
+.mudo,.nota{opacity:.75}.nota{font-size:14px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
+.rel{display:flex;gap:12px;background:rgba(255,255,255,.05);border-radius:12px;padding:12px}
+.rel h3,.bicho h3{margin:0 0 4px}.rel p,.bicho p{margin:4px 0}
+.difs .abas{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.difs .abas button{font:inherit;font-weight:700;color:inherit;background:rgba(255,255,255,.07);border:0;border-radius:99px;padding:8px 14px;min-height:40px;cursor:pointer}
+.difs .abas button[aria-selected=true]{background:var(--cor);color:#17131f}
+.boneco{display:inline-block;width:var(--w);height:var(--h);background-size:calc(var(--w)*var(--n)) 100%;background-repeat:no-repeat;image-rendering:pixelated;animation:boneco var(--s) steps(var(--n)) infinite}
+@keyframes boneco{to{background-position-x:calc(var(--w)*var(--n)*-1)}}
+@media (prefers-reduced-motion:reduce){.boneco{animation:none}}
+.card.bicho{display:flex;gap:12px;margin:0}
+.vitrine{align-self:flex-start;flex:0 0 104px;min-height:96px;display:flex;align-items:flex-end;justify-content:center;background:rgba(255,255,255,.08);border-radius:10px;padding:8px;overflow:hidden}
+.card.chefe{display:flex;gap:14px}.vitrine.grande{flex-basis:170px;align-items:center}
+@media (max-width:560px){.card.chefe{flex-direction:column}.vitrine.grande{flex-basis:130px}}
+.olho{font-size:13px;opacity:.75;margin:0}
+.cena{position:relative;border-radius:14px;overflow:hidden;margin:0 0 12px;line-height:0}
+.cena>img{width:100%;height:auto;image-rendering:pixelated;display:block}
+.cena .palco{position:absolute;left:5%;right:5%;bottom:11%;display:flex;justify-content:space-around;align-items:flex-end}
+.atos{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.ato{background:rgba(255,255,255,.05);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none}
+.ato .cena{border-radius:0;margin:0}.ato .txt{padding:12px 14px}.ato h3{margin:2px 0 6px}
+.roda{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:18px;margin:10px 0}

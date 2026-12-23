@@ -1,4 +1,4 @@
-/* Wiki de Velárdia Saga: busca, menu e navegação. Roda no aparelho, sem enviar nada a ninguém. */
+/* Wiki de Velárdia: busca, menu e navegação. Roda no aparelho, sem enviar nada a ninguém. */
 (function(){
 var raiz=document.documentElement.getAttribute('data-raiz')||'';
 var indice=null,carregando=false,espera=[];
@@ -104,4 +104,35 @@ function rolar(){
 window.addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(rolar);}},{passive:true});
 if(sobe)sobe.addEventListener('click',function(e){e.preventDefault();window.scrollTo(0,0);});
 rolar();
+})();
+
+// Abas de dificuldade: a escolha vale para a wiki inteira.
+(function () {
+  var blocos = document.querySelectorAll(".difs"), chave = "velardia-dif", atual;
+  if (!blocos.length) return;
+  try { atual = localStorage.getItem(chave); } catch (e) {}
+  function mostrar(d) {
+    blocos.forEach(function (b) {
+      var partes = b.querySelectorAll(".dif"), tem = b.querySelector('.dif[data-dif="' + d + '"]') || partes[0];
+      partes.forEach(function (p) { p.hidden = p !== tem; });
+      b.querySelectorAll(".abas button").forEach(function (x) { x.setAttribute("aria-selected", x.dataset.dif === tem.dataset.dif); });
+    });
+  }
+  blocos.forEach(function (b) {
+    var barra = document.createElement("div");
+    barra.className = "abas"; barra.setAttribute("role", "tablist");
+    b.querySelectorAll(".dif").forEach(function (p) {
+      var t = p.querySelector("h4"), x = document.createElement("button");
+      x.type = "button"; x.setAttribute("role", "tab"); x.dataset.dif = p.dataset.dif; x.textContent = t.textContent; t.hidden = true;
+      x.addEventListener("click", function () {
+        var y = barra.getBoundingClientRect().top;
+        try { localStorage.setItem(chave, p.dataset.dif); } catch (e) {}
+        mostrar(p.dataset.dif);
+        window.scrollBy(0, barra.getBoundingClientRect().top - y);
+      });
+      barra.appendChild(x);
+    });
+    b.insertBefore(barra, b.firstChild);
+  });
+  mostrar(atual || "normal");
 })();
