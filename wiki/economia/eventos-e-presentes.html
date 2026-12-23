@@ -1,111 +1,35 @@
 <!doctype html>
-<html lang="pt-BR" data-raiz="../">
+<html lang="pt-BR" data-raiz="../" style="--fundo:#221a29;--faixa:#312839;--linha:#544c5d;--tinta:#f2eef8;--suave:#cabfd6;--cor:#acb9fe;--sobre:#0b0d21;--chao:#685f71;color-scheme:dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eventos e presentes · Wiki de Velárdia</title>
+<title>Eventos e presentes, Wiki de Velárdia</title>
 <meta name="description" content="Evento de 7 dias, Presente do dia e o prêmio por convidar amigos.">
-<meta name="theme-color" content="#110f18">
-<meta property="og:title" content="Eventos e presentes · Wiki de Velárdia">
+<meta name="theme-color" content="#221a29">
+<meta property="og:title" content="Eventos e presentes, Wiki de Velárdia">
 <meta property="og:description" content="Evento de 7 dias, Presente do dia e o prêmio por convidar amigos.">
 <meta property="og:image" content="https://nollyamsr.github.io/wiki/img/icone_192.png">
 <link rel="icon" href="../img/favicon.png">
 <link rel="apple-touch-icon" href="../img/icone_192.png">
+<link rel="preload" href="../fontes/titulo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../wiki.css">
 </head>
-<body class="pag" style="--cor:#ffd24a">
+<body class="pag">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="top">
-<button class="menu" id="menu" type="button" aria-label="Abrir o menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<a class="nome" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia" width="120" height="46"><span>Wiki</span></a>
-<div class="busca topo"><input class="q" type="search" placeholder="Buscar: habilidade, pet, chefe, item…" autocomplete="off" aria-label="Buscar na Wiki"><div class="res" role="listbox"></div></div>
-</header>
-<div class="veu" id="veu"></div>
-<div class="lay">
-<nav class="side" id="side" aria-label="Páginas da Wiki">
-<a class="ini" href="../index.html"><img class="ic m" src="../img/favicon.png" alt=""> Início</a>
-<details class="grp" style="--cor:#f2c14e"><summary><img class="ic m" src="../img/itens_bussola.png" alt="" loading="lazy"><span>Começar</span><i>3</i></summary>
-<a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia</a>
-<a href="../comecar/primeiros-passos.html">Primeiros passos</a>
-<a href="../comecar/o-que-abre.html">O que abre em cada fase</a>
-</details>
-<details class="grp" style="--cor:#ff9a3c"><summary><img class="ic m" src="../img/missoes_heroi.png" alt="" loading="lazy"><span>Herói</span><i>7</i></summary>
-<a href="../heroi/atributos.html">Status do herói</a>
-<a href="../heroi/poder.html">Poder</a>
-<a href="../heroi/niveis.html">Níveis e XP</a>
-<a href="../heroi/habilidades.html">Gladiador: habilidades</a>
-<a href="../heroi/ascensao.html">Ascensão</a>
-<a href="../heroi/runas.html">Runas</a>
-<a href="../heroi/reliquias.html">Relíquias</a>
-</details>
-<details class="grp" style="--cor:#ef6351"><summary><img class="ic m" src="../img/missoes_aventura.png" alt="" loading="lazy"><span>Aventura</span><i>18</i></summary>
-<a href="../aventura/aventura.html">Como funciona a luta</a>
-<a href="../aventura/regioes.html">Os 10 atos</a>
-<a href="../aventura/ato-1.html">Ato 1: O Caminho das Cinzas</a>
-<a href="../aventura/ato-2.html">Ato 2: As Terras de Brasa</a>
-<a href="../aventura/ato-3.html">Ato 3: A Longa Geada</a>
-<a href="../aventura/ato-4.html">Ato 4: O Pântano que Engole</a>
-<a href="../aventura/ato-5.html">Ato 5: O Reino de Areia</a>
-<a href="../aventura/ato-6.html">Ato 6: O Reino Sob a Pedra</a>
-<a href="../aventura/ato-7.html">Ato 7: O Mar Sem Fundo</a>
-<a href="../aventura/ato-8.html">Ato 8: As Ilhas do Céu</a>
-<a href="../aventura/ato-9.html">Ato 9: A Noite Sem Lua</a>
-<a href="../aventura/ato-10.html">Ato 10: O Ninho da Sombra</a>
-<a href="../aventura/fases.html">Níveis por região</a>
-<a href="../aventura/monstros.html">Monstros</a>
-<a href="../aventura/chefes.html">Guardiões e chefes</a>
-<a href="../aventura/dificuldades.html">Dificuldades</a>
-<a href="../aventura/elementos.html">Elementos e Resistência</a>
-<a href="../aventura/bestiario.html">Bestiário</a>
-</details>
-<details class="grp" style="--cor:#6fa8ff"><summary><img class="ic m" src="../img/missoes_forja.png" alt="" loading="lazy"><span>Equipamentos</span><i>5</i></summary>
-<a href="../equipamentos/equipamentos.html">Peças</a>
-<a href="../equipamentos/baus.html">Baús</a>
-<a href="../equipamentos/forja.html">Ferreira</a>
-<a href="../equipamentos/materiais.html">Materiais e encaixes</a>
-<a href="../equipamentos/bolsa-e-armazem.html">Inventário e Armazém</a>
-</details>
-<details class="grp" style="--cor:#5fd08a"><summary><img class="ic m" src="../img/missoes_pets.png" alt="" loading="lazy"><span>Pets</span><i>4</i></summary>
-<a href="../pets/pets.html">Pets: como funcionam</a>
-<a href="../pets/todos-os-pets.html">Todos os pets</a>
-<a href="../pets/ovos.html">Ovos</a>
-<a href="../pets/invocacao.html">Invocação</a>
-</details>
-<details class="grp" style="--cor:#b48cff"><summary><img class="ic m" src="../img/missoes_torre.png" alt="" loading="lazy"><span>Modos de jogo</span><i>5</i></summary>
-<a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a>
-<a href="../modos/masmorras.html">Cofre de Ouro</a>
-<a href="../modos/chefe-da-semana.html">Chefe da Semana</a>
-<a href="../modos/expedicao.html">Expedição</a>
-<a href="../modos/ranking.html">Ranking da Torre</a>
-</details>
-<details class="grp" style="--cor:#ffd24a" open><summary><img class="ic m" src="../img/luta_novos_luta_ouro.png" alt="" loading="lazy"><span>Economia</span><i>9</i></summary>
-<a href="../economia/moedas.html">Moedas</a>
-<a href="../economia/loja.html">Loja</a>
-<a href="../economia/mercado-do-viajante.html">Mercado do Viajante</a>
-<a href="../economia/missoes.html">Missões e Contratos</a>
-<a href="../economia/festival-da-neve.html">Festival da Neve</a>
-<a href="../economia/eventos-e-presentes.html" class="atual" aria-current="page">Eventos e presentes</a>
-<a href="../economia/evento-da-comunidade.html">Evento da comunidade</a>
-<a href="../economia/conquistas.html">Conquistas e títulos</a>
-<a href="../economia/itens.html">Itens</a>
-</details>
-<details class="grp" style="--cor:#8fd3e8"><summary><img class="ic m" src="../img/itens_lampiao.png" alt="" loading="lazy"><span>Ajuda</span><i>3</i></summary>
-<a href="../ajuda/configuracoes.html">Configurações</a>
-<a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a>
-<a href="../ajuda/glossario.html">Glossário</a>
-</details>
-</nav>
+<header class="topo"><a class="marca" href="../index.html"><img src="../img/logo_p.webp" alt="Velárdia, início da Wiki" width="120" height="46"></a>
+<nav aria-label="Assuntos"><a href="../aventura/regioes.html">Mundos</a><a href="../aventura/monstros.html">Monstros</a><a href="../heroi/habilidades.html">Herói</a><a href="../equipamentos/equipamentos.html">Equipamentos</a><a href="../pets/todos-os-pets.html">Pets</a><a href="../modos/torre-de-aiskar.html">Modos</a><a href="../economia/moedas.html" class="aqui">Economia</a><a href="../ajuda/perguntas-frequentes.html">Ajuda</a></nav>
+<button type="button" class="abre-busca" data-busca><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>Buscar</span></button></header>
 <main id="conteudo">
-<div class="phead"><span class="pic"><img class="ic g" src="../img/loja_aba_gratis.png" alt="" loading="lazy"></span><div><p class="mig"><a href="../index.html">Início</a> › Economia</p><h1>Eventos e presentes</h1><p class="lead">Evento de 7 dias, Presente do dia e o prêmio por convidar amigos.</p></div></div><nav class="ind" aria-label="Nesta página"><a href="#evento">Evento de 7 dias</a><a href="#presente">Presente do dia</a><a href="#convites">Convidar amigos</a><a href="#teste-aberto">Presente do teste aberto</a></nav>
-<section id="evento"><h2>Evento de 7 dias</h2><div class="card bicho"><div class="vitrine"><span class="boneco " role="img" aria-label="Dragonete" style="--n:5;--w:88.0px;--h:96.0px;--s:1.25s;background-image:url(../img/m/pet_dragonete_brasa.webp)"></span></div><div><p>Para contas novas. Cada dia abre um grupo de missões, por 7 dias, e você tem <b>14 dias</b> para terminar. Cada missão vale 1 ponto. O último prêmio é o pet <b>Dragonete</b>, que só sai aqui.</p></div></div><div class="scroll"><table class=""><thead><tr><th>Pontos</th><th>Prêmio</th></tr></thead><tbody><tr><td>8</td><td><b>250</b> de Éter, Centelha do Saber</td></tr><tr><td>16</td><td><b>400</b> de Éter, Centelha da Riqueza</td></tr><tr><td>24</td><td><b>500</b> de Éter, Centelha da Fúria</td></tr><tr><td>32</td><td><b>600</b> de Éter, 2 dias da Bênção da Aurora</td></tr><tr><td>40</td><td><b>750</b> de Éter, Centelha do Saber x2</td></tr><tr><td>48</td><td><b>1.000</b> de Éter, Centelha da Riqueza x2</td></tr><tr><td>54</td><td><b>Dragonete</b>, <b>1.500</b> de Éter</td></tr></tbody></table></div><p>São 5.000 de Éter ao todo.</p><h3>As missões de cada dia</h3><div class="scroll"><table class="nums"><thead><tr><th>Dia</th><th>Monstros</th><th>Elites</th><th>Chefes</th><th>Subir a Ascensão</th><th>Vender itens</th><th>Níveis de pet</th><th>Fases novas</th><th>Ganho com o jogo fechado</th></tr></thead><tbody><tr><td>1</td><td>150</td><td>5</td><td>1</td><td>5</td><td>5</td><td>2</td><td>2</td><td>1</td></tr><tr><td>2</td><td>180</td><td>6</td><td>1</td><td>6</td><td>6</td><td>2</td><td>2</td><td>1</td></tr><tr><td>3</td><td>210</td><td>7</td><td>1</td><td>7</td><td>8</td><td>3</td><td>3</td><td>1</td></tr><tr><td>4</td><td>240</td><td>8</td><td>1</td><td>8</td><td>8</td><td>3</td><td>3</td><td>1</td></tr><tr><td>5</td><td>270</td><td>9</td><td>2</td><td>9</td><td>10</td><td>4</td><td>4</td><td>2</td></tr><tr><td>6</td><td>300</td><td>10</td><td>2</td><td>10</td><td>10</td><td>4</td><td>4</td><td>2</td></tr><tr><td>7</td><td>330</td><td>11</td><td>2</td><td>11</td><td>12</td><td>5</td><td>4</td><td>2</td></tr></tbody></table></div></section>
-<section id="presente"><h2>Presente do dia</h2><p>Todo dia, <b>30 de Éter</b> e um item, na aba Grátis da Loja ou no Quadro do dia. Um vídeo repete o presente.</p><div class="scroll"><table class=""><thead><tr><th>Dia</th><th>Item</th></tr></thead><tbody><tr><td>Domingo</td><td>Chave Mestra</td></tr><tr><td>Segunda</td><td>Centelha do Saber</td></tr><tr><td>Terça</td><td>Chave do Cofre</td></tr><tr><td>Quarta</td><td>Centelha da Riqueza</td></tr><tr><td>Quinta</td><td>Chave de Aiskar</td></tr><tr><td>Sexta</td><td>Centelha da Fúria</td></tr><tr><td>Sábado</td><td>Bússola do Viajante</td></tr></tbody></table></div></section>
-<section id="convites"><h2>Convidar amigos</h2><p>Mande o seu código pelo botão <b>Convidar</b>, no menu da luta ou no Perfil. Só jogador novo pode usar um código. O seu prêmio vem quando o amigo vence os 4 chefes de região do Ato 1.</p><div class="scroll"><table class="nums"><thead><tr><th>Chefe que o amigo venceu</th><th>Você ganha (3 primeiros amigos)</th><th>Do 4º amigo em diante</th><th>O amigo ganha</th></tr></thead><tbody><tr><td>Brugg (25)</td><td>50</td><td>10</td><td>50</td></tr><tr><td>Serak (50)</td><td>50</td><td>20</td><td>50</td></tr><tr><td>Gruzz (75)</td><td>100</td><td>20</td><td>50</td></tr><tr><td>Vórax (100)</td><td>100</td><td>50</td><td>50</td></tr></tbody></table></div><p>O amigo também ganha <b>100 de Éter</b> ao entrar. Não há limite de amigos.</p><div class="scroll"><table class=""><thead><tr><th>Amigos que venceram a Vila em Cinzas</th><th>Título</th></tr></thead><tbody><tr><td>3</td><td>Anfitrião</td></tr><tr><td>10</td><td>Chamador de Heróis</td></tr><tr><td>25</td><td>Líder de Bando</td></tr><tr><td>50</td><td>Estandarte de Velárdia</td></tr><tr><td>100</td><td>Farol dos Heróis</td></tr></tbody></table></div></section>
-<section id="teste-aberto"><h2>Presente do teste aberto</h2><p>Quem entrar até <b>31/12/2026</b> recebe o título <b>Beta Tester</b>, 300 de Éter e 3 dias da Bênção da Aurora.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../economia/festival-da-neve.html"><small>← Anterior</small><b>Festival da Neve</b></a><a class="prox" href="../economia/evento-da-comunidade.html"><small>Próxima →</small><b>Evento da comunidade</b></a></nav>
-<footer><img src="../img/logo_p.webp" alt="" width="90" height="35"><p>Wiki oficial de Velárdia · Stormleaf · versão 0.5.0 do jogo.<br>Os números saem direto do jogo e podem mudar durante o teste. Dúvidas: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p></footer>
+<div class="cabeca"><div class="mundo janela" data-cena="vale_das_lanternas" data-gente="heroi_parado:.44:1 pet_gato_da_lua:.56:-1" data-sobra="26" data-alto="150" style="background-color:#685f71"></div><div class="miolo"><h1>Eventos e presentes</h1><p class="resumo">Evento de 7 dias, Presente do dia e o prêmio por convidar amigos.</p><nav class="irmas" aria-label="Economia"><a href="../economia/moedas.html">Moedas</a><a href="../economia/loja.html">Loja</a><a href="../economia/mercado-do-viajante.html">Mercado do Viajante</a><a href="../economia/missoes.html">Missões e Contratos</a><a href="../economia/festival-da-neve.html">Festival da Neve</a><a href="../economia/eventos-e-presentes.html" aria-current="page">Eventos e presentes</a><a href="../economia/evento-da-comunidade.html">Evento da comunidade</a><a href="../economia/conquistas.html">Conquistas e títulos</a><a href="../economia/itens.html">Itens</a></nav></div></div><div class="miolo texto"><aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#evento">Evento de 7 dias</a><a href="#presente">Presente do dia</a><a href="#convites">Convidar amigos</a><a href="#teste-aberto">Presente do teste aberto</a></aside><article><section id="evento"><h2>Evento de 7 dias</h2><div class="card bicho"><div class="vitrine"><span class="boneco " role="img" aria-label="Dragonete" style="--n:5;--w:88.0px;--h:96.0px;--s:1.25s;--y:2076.0px;--fw:740.0px;--fh:2282.0px;background-image:url(../img/m/pet.webp)"></span></div><div><p>Para contas novas. Cada dia abre um grupo de missões, por 7 dias, e você tem <b>14 dias</b> para terminar. Cada missão vale 1 ponto. O último prêmio é o pet <b>Dragonete</b>, que só sai aqui.</p></div></div><div class="scroll"><table class=""><thead><tr><th>Pontos</th><th>Prêmio</th></tr></thead><tbody><tr><td>8</td><td><b>250</b> de Éter, Centelha do Saber</td></tr><tr><td>16</td><td><b>400</b> de Éter, Centelha da Riqueza</td></tr><tr><td>24</td><td><b>500</b> de Éter, Centelha da Fúria</td></tr><tr><td>32</td><td><b>600</b> de Éter, 2 dias da Bênção da Aurora</td></tr><tr><td>40</td><td><b>750</b> de Éter, Centelha do Saber x2</td></tr><tr><td>48</td><td><b>1.000</b> de Éter, Centelha da Riqueza x2</td></tr><tr><td>54</td><td><b>Dragonete</b>, <b>1.500</b> de Éter</td></tr></tbody></table></div><p>São 5.000 de Éter ao todo.</p><h3>As missões de cada dia</h3><div class="scroll"><table class="nums"><thead><tr><th>Dia</th><th>Monstros</th><th>Elites</th><th>Chefes</th><th>Subir a Ascensão</th><th>Vender itens</th><th>Níveis de pet</th><th>Fases novas</th><th>Ganho com o jogo fechado</th></tr></thead><tbody><tr><td>1</td><td>150</td><td>5</td><td>1</td><td>5</td><td>5</td><td>2</td><td>2</td><td>1</td></tr><tr><td>2</td><td>180</td><td>6</td><td>1</td><td>6</td><td>6</td><td>2</td><td>2</td><td>1</td></tr><tr><td>3</td><td>210</td><td>7</td><td>1</td><td>7</td><td>8</td><td>3</td><td>3</td><td>1</td></tr><tr><td>4</td><td>240</td><td>8</td><td>1</td><td>8</td><td>8</td><td>3</td><td>3</td><td>1</td></tr><tr><td>5</td><td>270</td><td>9</td><td>2</td><td>9</td><td>10</td><td>4</td><td>4</td><td>2</td></tr><tr><td>6</td><td>300</td><td>10</td><td>2</td><td>10</td><td>10</td><td>4</td><td>4</td><td>2</td></tr><tr><td>7</td><td>330</td><td>11</td><td>2</td><td>11</td><td>12</td><td>5</td><td>4</td><td>2</td></tr></tbody></table></div></section><section id="presente"><h2>Presente do dia</h2><p>Todo dia, <b>30 de Éter</b> e um item, na aba Grátis da Loja ou no Quadro do dia. Um vídeo repete o presente.</p><div class="scroll"><table class=""><thead><tr><th>Dia</th><th>Item</th></tr></thead><tbody><tr><td>Domingo</td><td>Chave Mestra</td></tr><tr><td>Segunda</td><td>Centelha do Saber</td></tr><tr><td>Terça</td><td>Chave do Cofre</td></tr><tr><td>Quarta</td><td>Centelha da Riqueza</td></tr><tr><td>Quinta</td><td>Chave de Aiskar</td></tr><tr><td>Sexta</td><td>Centelha da Fúria</td></tr><tr><td>Sábado</td><td>Bússola do Viajante</td></tr></tbody></table></div></section><section id="convites"><h2>Convidar amigos</h2><p>Mande o seu código pelo botão <b>Convidar</b>, no menu da luta ou no Perfil. Só jogador novo pode usar um código. O seu prêmio vem quando o amigo vence os 4 chefes de região do Ato 1.</p><div class="scroll"><table class="nums"><thead><tr><th>Chefe que o amigo venceu</th><th>Você ganha (3 primeiros amigos)</th><th>Do 4º amigo em diante</th><th>O amigo ganha</th></tr></thead><tbody><tr><td>Brugg (25)</td><td>50</td><td>10</td><td>50</td></tr><tr><td>Serak (50)</td><td>50</td><td>20</td><td>50</td></tr><tr><td>Gruzz (75)</td><td>100</td><td>20</td><td>50</td></tr><tr><td>Vórax (100)</td><td>100</td><td>50</td><td>50</td></tr></tbody></table></div><p>O amigo também ganha <b>100 de Éter</b> ao entrar. Não há limite de amigos.</p><div class="scroll"><table class=""><thead><tr><th>Amigos que venceram a Vila em Cinzas</th><th>Título</th></tr></thead><tbody><tr><td>3</td><td>Anfitrião</td></tr><tr><td>10</td><td>Chamador de Heróis</td></tr><tr><td>25</td><td>Líder de Bando</td></tr><tr><td>50</td><td>Estandarte de Velárdia</td></tr><tr><td>100</td><td>Farol dos Heróis</td></tr></tbody></table></div></section><section id="teste-aberto"><h2>Presente do teste aberto</h2><p>Quem entrar até <b>31/12/2026</b> recebe o título <b>Beta Tester</b>, 300 de Éter e 3 dias da Bênção da Aurora.</p></section><nav class="pn" aria-label="Outras páginas"><a class="ant" href="../economia/festival-da-neve.html"><small>Anterior</small>Festival da Neve</a><a class="prox" href="../economia/evento-da-comunidade.html"><small>Próxima</small>Evento da comunidade</a></nav></article></div>
 </main>
-<aside class="toc" aria-label="Nesta página"><b>Nesta página</b><a href="#evento">Evento de 7 dias</a><a href="#presente">Presente do dia</a><a href="#convites">Convidar amigos</a><a href="#teste-aberto">Presente do teste aberto</a></aside>
-</div>
-<a class="sobe" id="sobe" href="#" aria-label="Voltar ao topo">↑</a>
-<script src="../busca.js" defer></script>
+<footer><img src="../img/logo_p.webp" alt="Velárdia" width="120" height="46"><p>Wiki oficial, feita pela Stormleaf. Versão 0.5.0 do jogo. Dúvidas e erros: <a href="mailto:stormleafstudio@gmail.com">stormleafstudio@gmail.com</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.stormleaf.velardia">Baixar na Google Play</a></p></footer>
+<nav class="polegar" aria-label="Atalhos"><a href="../index.html"><img class="ic n" src="../img/itens_bussola.webp" alt="" loading="lazy">Início</a><a href="../aventura/regioes.html"><img class="ic n" src="../img/luta_novos_luta_mapa.webp" alt="" loading="lazy">Mundos</a><button type="button" data-busca><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Buscar</button><a href="../aventura/monstros.html"><img class="ic n" src="../img/missoes_cacada.webp" alt="" loading="lazy">Monstros</a><button type="button" data-menu><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Tudo</button></nav>
+<dialog id="busca" aria-label="Buscar na Wiki"><form method="dialog"><label class="campo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input type="search" id="q" placeholder="Monstro, pet, item, habilidade" autocomplete="off" aria-label="Buscar na Wiki"></label><button class="fechar" aria-label="Fechar">Fechar</button></form><div id="res" role="listbox"></div></dialog>
+<dialog id="menu" aria-label="Todas as páginas"><form method="dialog"><button class="fechar">Fechar</button></form><div class="indice"><div><h3><img class="ic m" src="../img/itens_bussola.webp" alt="" loading="lazy">Começar</h3><a href="../comecar/o-que-e-o-jogo.html">O que é Velárdia</a><a href="../comecar/primeiros-passos.html">Primeiros passos</a><a href="../comecar/o-que-abre.html">O que abre em cada fase</a></div><div><h3><img class="ic m" src="../img/missoes_heroi.webp" alt="" loading="lazy">Herói</h3><a href="../heroi/atributos.html">Status do herói</a><a href="../heroi/poder.html">Poder</a><a href="../heroi/niveis.html">Níveis e XP</a><a href="../heroi/habilidades.html">Gladiador: habilidades</a><a href="../heroi/ascensao.html">Ascensão</a><a href="../heroi/runas.html">Runas</a><a href="../heroi/reliquias.html">Relíquias</a></div><div><h3><img class="ic m" src="../img/missoes_aventura.webp" alt="" loading="lazy">Aventura</h3><a href="../aventura/aventura.html">Como funciona a luta</a><a href="../aventura/regioes.html">Os 10 atos</a><a href="../aventura/ato-1.html">Ato 1: O Caminho das Cinzas</a><a href="../aventura/ato-2.html">Ato 2: As Terras de Brasa</a><a href="../aventura/ato-3.html">Ato 3: A Longa Geada</a><a href="../aventura/ato-4.html">Ato 4: O Pântano que Engole</a><a href="../aventura/ato-5.html">Ato 5: O Reino de Areia</a><a href="../aventura/ato-6.html">Ato 6: O Reino Sob a Pedra</a><a href="../aventura/ato-7.html">Ato 7: O Mar Sem Fundo</a><a href="../aventura/ato-8.html">Ato 8: As Ilhas do Céu</a><a href="../aventura/ato-9.html">Ato 9: A Noite Sem Lua</a><a href="../aventura/ato-10.html">Ato 10: O Ninho da Sombra</a><a href="../aventura/fases.html">Níveis por região</a><a href="../aventura/monstros.html">Monstros e chefes</a><a href="../aventura/dificuldades.html">Dificuldades</a><a href="../aventura/elementos.html">Elementos e Resistência</a><a href="../aventura/bestiario.html">Bestiário</a></div><div><h3><img class="ic m" src="../img/missoes_forja.webp" alt="" loading="lazy">Equipamentos</h3><a href="../equipamentos/equipamentos.html">Peças</a><a href="../equipamentos/baus.html">Baús</a><a href="../equipamentos/forja.html">Ferreira</a><a href="../equipamentos/materiais.html">Materiais e encaixes</a><a href="../equipamentos/bolsa-e-armazem.html">Inventário e Armazém</a></div><div><h3><img class="ic m" src="../img/missoes_pets.webp" alt="" loading="lazy">Pets</h3><a href="../pets/pets.html">Pets: como funcionam</a><a href="../pets/todos-os-pets.html">Todos os pets</a><a href="../pets/ovos.html">Ovos</a><a href="../pets/invocacao.html">Invocação</a></div><div><h3><img class="ic m" src="../img/missoes_torre.webp" alt="" loading="lazy">Modos de jogo</h3><a href="../modos/torre-de-aiskar.html">Torre de Aiskar</a><a href="../modos/masmorras.html">Cofre de Ouro</a><a href="../modos/chefe-da-semana.html">Chefe da Semana</a><a href="../modos/expedicao.html">Expedição</a><a href="../modos/ranking.html">Ranking da Torre</a></div><div><h3><img class="ic m" src="../img/luta_novos_luta_ouro.webp" alt="" loading="lazy">Economia</h3><a href="../economia/moedas.html">Moedas</a><a href="../economia/loja.html">Loja</a><a href="../economia/mercado-do-viajante.html">Mercado do Viajante</a><a href="../economia/missoes.html">Missões e Contratos</a><a href="../economia/festival-da-neve.html">Festival da Neve</a><a href="../economia/eventos-e-presentes.html" aria-current="page">Eventos e presentes</a><a href="../economia/evento-da-comunidade.html">Evento da comunidade</a><a href="../economia/conquistas.html">Conquistas e títulos</a><a href="../economia/itens.html">Itens</a></div><div><h3><img class="ic m" src="../img/itens_lampiao.webp" alt="" loading="lazy">Ajuda</h3><a href="../ajuda/configuracoes.html">Configurações</a><a href="../ajuda/perguntas-frequentes.html">Perguntas frequentes</a><a href="../ajuda/glossario.html">Glossário</a></div></div></dialog>
+<dialog id="ficha" aria-label="Ficha da criatura"></dialog>
+<script src="../cenas.js" defer></script>
+<script src="../mundo.js" defer></script>
+<script src="../wiki.js" defer></script>
 </body>
 </html>
